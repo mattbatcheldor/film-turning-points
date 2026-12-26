@@ -1,2 +1,13 @@
-# film-turning-points
-Film Turning Points — 100 decisions that changed cinema, curated by Matthew Batcheldor.
+# Film Turning Points — Cinematic edition
+
+Open `index.html` in a web browser, or upload the **contents** of this folder to your GitHub Pages repository. All 100 case images are local WebP files, so edition pages remain readable offline; external evidence and licence links require an internet connection.
+
+## Changes
+- All ten editions, all 100 existing cases, case text and evidence URLs preserved.
+- Replaced abstract opening-story SVGs with locally packaged archival or context photography.
+- Unique image for every case, visible in the case list and expanded evidence column.
+- Updated visual system with dark cinema feature panels, amber accents, cream editorial typography, and responsive navigation and story rows.
+- Added source and licence attribution in expanded cases and `image-credits.html`. `image-sources.csv` contains original asset URLs, source pages, reported licences, creators, contextual labels, source descriptions, and source restrictions.
+- Case index deep links now open the linked case.
+
+Rights status is reported from the published Wikimedia Commons file metadata, not independently warranted. Photographs of later events, exhibits, people and technologies are contextual images rather than film stills. Check source pages and applicable public-domain, trademark and personality rights before public release. Image files retain their stated licence; this package does not claim exclusive image ownership.
