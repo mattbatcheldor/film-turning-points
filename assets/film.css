@@ -194,3 +194,70 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 @media(min-width:1050px){#predator{grid-column:span 2}#predator .spot-art{aspect-ratio:3/1.5}}
 @media(max-width:850px){.spot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spot-mast{grid-template-columns:1fr 1fr}.curator-teaser{grid-template-columns:.9fr 1fr}.teaser-art{min-height:15rem}.director-grid{grid-template-columns:1fr}.spot-section-head{grid-template-columns:1fr;gap:.2rem}}
 @media(max-width:600px){.curator-teaser,.spot-mast{grid-template-columns:1fr}.teaser-art{aspect-ratio:2/1;min-height:0}.teaser-copy h2{font-size:2.5rem}.spot-mast-art{max-width:100%;aspect-ratio:1.55}.spot-mast h1{font-size:clamp(3.5rem,15vw,5.3rem)}.spot-stats{gap:.65rem;font-size:.73rem}.spot-stats strong{font-size:1.9rem}.spot-grid{grid-template-columns:1fr}.edition-focus-list{grid-template-columns:1fr}.core-links{grid-template-columns:1fr 1fr}.director-card{grid-template-columns:6.5rem 1fr;padding:.85rem;gap:.85rem}.spot-section h2{font-size:2.65rem}.spot-card h3{font-size:1.95rem}.spot-mast-credit{font-size:.6rem}}
+
+/* Deep archive — genre chapters, part of the original editorial system */
+.genre-nav{font-weight:750;color:#875521!important}
+.genre-main{padding-bottom:2.5rem}
+.chapter-breadcrumb{display:flex;gap:.45rem;flex-wrap:wrap;font:.81rem/1.6 var(--sans);color:#cabfa9;padding:1.75rem 0 0}
+.chapter-breadcrumb a,.genre-main a:not(.genre-tile):not(.jack-link):not(.chapter-button){color:#eac17d}
+.genre-mast{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:clamp(1.5rem,5vw,4.5rem);padding:clamp(2rem,4vw,4rem) 0}
+.genre-mast h1{font:normal clamp(3rem,6.3vw,6.2rem)/.97 var(--serif);letter-spacing:-.052em;color:#fbf0da;margin:.55rem 0 1.15rem;overflow-wrap:break-word}
+.genre-mast h1 em{color:#e4b04d;font-weight:normal}
+.genre-mast figure,.featured-study figure{margin:0;min-width:0;border:1px solid #62533d}
+.genre-art{background-image:url('genre-images/cinema-atmospheres.webp');background-repeat:no-repeat;background-size:400% 300%;background-position:var(--gx) var(--gy);aspect-ratio:384/341;min-width:0}
+.genre-mast figure .genre-art{width:100%;aspect-ratio:384/341}
+.genre-tally{font:.86rem/1.5 var(--sans);color:#d8b577}
+.genre-montage,.expansion-montage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#1a1b15;border:1px solid #62533d;overflow:hidden}
+.genre-montage .art-label{grid-column:span 2}
+.collection-principle{padding:2rem 0;border-bottom:1px solid #51493c}
+.collection-principle h2,.featured-study h2,.genre-related h2{color:#fbf0da;font:normal clamp(1.75rem,4vw,3.8rem)/1.06 var(--serif);letter-spacing:-.042em;margin:.4rem 0 .7rem}
+.collection-principle p:not(.eyebrow),.featured-study p:not(.eyebrow),.genre-related p,.chapter-note p{font:.96rem/1.65 var(--sans);color:#d5c9b6;max-width:76ch}
+.featured-study{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.4rem);align-items:center;background:#262922;border:1px solid #62533d;padding:1.1rem;margin:2.5rem 0 0}
+.featured-study>div:first-child{min-width:0;max-width:390px}
+.featured-study>div:last-child{padding:.75rem}
+.featured-study a{display:inline-block;margin:.6rem 1rem .25rem 0;font-weight:650}
+.genre-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.genre-tile{display:flex;flex-direction:column;text-decoration:none;background:#242821;border:1px solid #5b523e;color:#f8ecd5;min-width:0;transition:border-color .15s,background .15s}
+.genre-tile:hover{border-color:#e4b04d;background:#2e3228}
+.genre-tile>.genre-art{aspect-ratio:384/341}
+.genre-tile>div:last-child{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.genre-tile h2{font:normal clamp(1.5rem,2.7vw,2.4rem)/1.03 var(--serif);margin:.3rem 0 .65rem;letter-spacing:-.035em;color:#fff4db}
+.genre-tile p:not(.spot-meta){font:.9rem/1.5 var(--sans);color:#d9cebb;margin:0 0 1rem}
+.genre-tile span{font:bold .82rem/1.4 var(--sans);color:#e4b04d;margin-top:auto}
+.chapter-note{border-left:3px solid #bf8a39;padding:.6rem 1.1rem;margin:1.1rem 0;background:#292b22}
+.chapter-note p{margin:.35rem 0}
+.genre-filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,21rem);gap:1.3rem;align-items:end;margin-bottom:1.5rem}
+.genre-filter h2{margin-bottom:.55rem}
+.genre-filter p{font:.9rem/1.5 var(--sans);color:#d1c7b5}
+.genre-filter label,.genre-filter span{display:block;color:#d9ccb5;font:.78rem/1.7 var(--sans)}
+.genre-filter input{width:100%;box-sizing:border-box;font:1rem var(--sans);padding:.75rem;background:#191c16;border:1px solid #887554;color:#fff3dd;border-radius:0}
+.genre-filter input::placeholder{color:#b4a991}
+.genre-study-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.genre-study-grid .spot-card{border-top:2px solid #8e713f}
+.genre-study-grid .study-card[hidden]{display:none}
+.study-card .spot-card-body{padding:1.25rem}
+.study-card .spot-hook{margin:.65rem 0 .9rem}
+.study-card .spot-details p.source-method{font:.76rem/1.45 var(--sans);color:#c3b9a7}
+.jack-tag{color:#eac17d;border:1px solid #72613e;display:inline-block;padding:.22rem .45rem;font:.68rem/1.35 var(--sans);margin-bottom:.25rem}
+.jack-link{text-decoration:none;display:block}.jack-link:hover{border-color:#e4b04d}
+.jack-link .edition-ref{color:#eac17d}
+.genre-related{padding:2rem 0;border-top:1px solid #51493c}
+.chapter-button{display:inline-flex;text-decoration:none;background:#e4b04d;color:#181a14!important;font:bold .87rem/1.4 var(--sans);padding:.85rem 1rem;margin:.5rem .4rem .5rem 0;align-items:center}
+.chapter-button:hover{background:#f2ca7b}
+.archive-expansion-teaser{background:#20231c;border:1px solid #554b3c;color:#f4ead6;display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(1rem,2.7vw,2.6rem);padding:1.3rem;margin:1.4rem 0 1.75rem;align-items:center}
+.archive-expansion-teaser h2{font:normal clamp(2.2rem,4.1vw,4.15rem)/1.03 var(--serif);letter-spacing:-.04em;margin:.5rem 0 .75rem;color:#f8ecd7}
+.archive-expansion-teaser p{font:.94rem/1.6 var(--sans);max-width:63ch}
+.archive-expansion-teaser .eyebrow{font:bold .72rem/1.4 var(--sans);color:#e4b04d;text-transform:uppercase;letter-spacing:.1em}
+.archive-expansion-teaser a:not(.chapter-button){color:#e4b04d}
+.era-expansion{border-block:1px solid var(--line);margin:2.3rem 0;padding:1.8rem 0}
+.era-expansion h2{font:normal clamp(1.75rem,3.2vw,3.2rem)/1.1 var(--serif);margin:.5rem 0}
+.era-expansion details{border:1px solid var(--line);padding:.9rem 1rem;margin:1.1rem 0}
+.era-expansion summary{cursor:pointer;font-weight:700;display:flex;justify-content:space-between;align-items:center;list-style:none}
+.era-expansion summary::-webkit-details-marker{display:none}.era-expansion details[open] summary span{transform:rotate(45deg)}
+.era-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem 1rem;margin-top:.7rem}
+.era-links a{display:block;border-bottom:1px solid var(--line);padding:.65rem 0;font:.9rem/1.5 var(--sans);color:inherit;text-decoration:none}
+.era-links a:hover{text-decoration:underline}.era-links span,.era-links small{color:var(--muted);font-size:.77rem}
+.expanded-row small{color:var(--muted);font-size:.75rem}
+@media(min-width:57rem){.edition-bar>.edition-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:850px){.genre-grid,.genre-study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-mast{grid-template-columns:1.05fr .95fr}.genre-mast h1{font-size:clamp(2.8rem,6vw,4.6rem)}}
+@media(max-width:600px){.genre-mast,.featured-study,.genre-filter,.archive-expansion-teaser{grid-template-columns:1fr}.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.genre-tile>div:last-child{padding:.75rem}.genre-tile h2{font-size:1.45rem}.genre-tile p:not(.spot-meta){font-size:.78rem}.genre-tile .spot-meta{font-size:.58rem}.genre-study-grid,.era-links{grid-template-columns:1fr}.genre-mast h1{font-size:clamp(3rem,11vw,4.7rem)}.genre-mast figure{max-width:100%;width:min(100%,520px)}.featured-study>div:first-child{max-width:100%}.collection-principle h2{font-size:2.25rem}.expansion-montage{max-height:17rem}.expansion-montage .genre-art{aspect-ratio:1.6;background-size:400% 300%}.genre-stats{gap:.65rem}.chapter-breadcrumb{padding-top:1rem}}

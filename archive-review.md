@@ -19,3 +19,25 @@ The ten original chronological editions contain 100 unique core cases, each with
 Added 31 companion studies, linked to the era editions and searchable from the central index. The collection has 34 film studies (17 action, 12 additional science fiction, 5 director studies); 3 revisit existing core cases (Terminator 2, The Matrix, Crouching Tiger, Hidden Dragon). The central index contains 131 unique studies. The curator’s note paraphrases Matthew's stated connection to action and science fiction; seven director pathways reflect his stated favourite filmmakers. Sources back film identification, production and creative decisions; assessments of significance are editorial.
 
 See [spotlight case data](spotlight/cases.json), [claim ledger](spotlight/claim-ledger.csv) and [image sources](spotlight/image-sources.csv). Original image registry remains in [image-sources.csv](image-sources.csv).
+
+## Expanded archive · depth over ranking
+Added 256 new original editorial studies, creating 387 unique searchable archive entries (100 original cases, 31 companion studies, 256 new studies). The original ten era editions and case IDs remain intact. Each of the 12 genre chapters has a link into the historical spine. All new entries have source links located in BFI, AFI, film archives, festival programmes, official distributors or scholarly film reference material. Those sources establish identity or critical context; the editorial creative-move and significance statements have not received a full independent claim-by-claim audit. Years follow the commonly cited debut or release year, with occasional differences across festival and distribution records. The Jack Nicholson lens is cross-linked rather than counted as separate cases.
+
+| Genre chapter | New entries |
+|---|---:|
+| Origins & silent cinema | 15 |
+| Anime & manga adaptations | 30 |
+| Animation & stop motion | 13 |
+| Film noir & crime | 24 |
+| Horror & the uncanny | 24 |
+| Action & adventure | 21 |
+| Science fiction & speculative cinema | 24 |
+| Global art cinema & experiment | 43 |
+| Musicals & comedy | 13 |
+| Drama, stars & society | 23 |
+| Documentary & nonfiction | 11 |
+| Westerns, war & epics | 15 |
+
+[Case data](collection/cases.json) · [Source register](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv)
+
+Illustration: assets/genre-images/cinema-atmospheres.webp contains 12 original AI-generated chapter mood images, not film stills.
