@@ -1,0 +1,590 @@
+[
+  {
+    "id": "predator",
+    "title": "Predator",
+    "year": "1987",
+    "credits": "John McTiernan · Arnold Schwarzenegger, Carl Weathers",
+    "genre": "Action / science fiction",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 0,
+    "hook": "The hunt reverses the action hero",
+    "move": "McTiernan places the muscular action ensemble inside a science-fiction survival story: the film begins with familiar military adventure conventions before a non-human adversary overturns them.",
+    "impact": "The genre switch makes raw strength less important than observation, improvisation and vulnerability. Predator became a durable franchise because its premise can be reinvented around different people, settings and eras.",
+    "sources": [
+      "https://catalog.afi.com/Film/57783-PREDATOR?cxt=topsearches",
+      "https://www.bfi.org.uk/lists/five-films-watch-if-you-love-predator"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "terminator",
+    "title": "The Terminator",
+    "year": "1984",
+    "credits": "James Cameron · Arnold Schwarzenegger, Linda Hamilton",
+    "genre": "Action / science fiction",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 1,
+    "hook": "The star as an unstoppable antagonist",
+    "move": "Cameron and producer Gale Anne Hurd combine a time-travel paradox with a lean chase thriller; Schwarzenegger plays the threat rather than the conventional hero.",
+    "impact": "A high-concept premise, practical effects and narrative momentum made a relatively contained genre film the basis for a long-running science-fiction franchise.",
+    "sources": [
+      "https://www.afi.com/news/the-terminator-afi-movie-club/"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "commando",
+    "title": "Commando",
+    "year": "1985",
+    "credits": "Mark L. Lester · Arnold Schwarzenegger, Rae Dawn Chong",
+    "genre": "Action",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 2,
+    "hook": "The action star as the event",
+    "move": "Joel Silver's production builds a rescue mission around a recognisable star, a simple objective and escalating spectacle.",
+    "impact": "It is a revealing example of the mid-1980s star-driven action model: the actor's persona becomes part of the audience promise, supported by unmistakable tone and pace.",
+    "sources": [
+      "https://catalog.afi.com/Film/57535-COMMANDO?cxt=filmography"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "red-heat",
+    "title": "Red Heat",
+    "year": "1988",
+    "credits": "Walter Hill · Arnold Schwarzenegger, Jim Belushi",
+    "genre": "Action",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 3,
+    "hook": "The Cold War buddy thriller",
+    "move": "Hill pairs a Soviet police officer and an American detective in a cross-cultural buddy story. AFI records that the production received permission to film in Moscow's Red Square.",
+    "impact": "At a moment of changing East–West relations, the contrast between the leads becomes the film's commercial and comic engine. It broadens the Schwarzenegger persona beyond the solitary hero.",
+    "sources": [
+      "https://catalog.afi.com/Catalog/MovieDetails/59083?cxt=filmography"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "total-recall",
+    "title": "Total Recall",
+    "year": "1990",
+    "credits": "Paul Verhoeven · Arnold Schwarzenegger, Sharon Stone",
+    "genre": "Action / science fiction",
+    "edition": 7,
+    "image_type": "action",
+    "panel": 4,
+    "hook": "A spectacle that questions its own reality",
+    "move": "Paul Verhoeven adapts Philip K. Dick's idea of implanted memories into a science-fiction action film, using practical effects and world-building to give competing versions of reality physical form.",
+    "impact": "It shows how a major star vehicle can carry satire and ambiguity without abandoning spectacle. Its central question about identity invites viewers to reconsider the entire story.",
+    "sources": [
+      "https://catalog.afi.com/Catalog/MovieDetails/67086",
+      "https://www.bfi.org.uk/lists/great-action-film-every-year-1924-now"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "mad-max-2",
+    "title": "Mad Max 2: The Road Warrior",
+    "year": "1981",
+    "credits": "George Miller · Mel Gibson",
+    "genre": "Action / science fiction",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 5,
+    "hook": "The moving landscape as narrative",
+    "move": "Miller uses a spare story and elaborate vehicle choreography to turn a post-apocalyptic wasteland into a setting governed by motion and visual cause and effect.",
+    "impact": "Its fusion of western imagery and stunt-led filmmaking offers a model for telling a story through action itself, rather than stopping the story for action.",
+    "sources": [
+      "https://www.bfi.org.uk/features/where-begin-with-george-miller"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "die-hard",
+    "title": "Die Hard",
+    "year": "1988",
+    "credits": "John McTiernan · Bruce Willis, Alan Rickman",
+    "genre": "Action",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 6,
+    "hook": "The vulnerable hero in a confined space",
+    "move": "The film confines an ordinary, reluctant police officer to a high-rise and contrasts his improvisation with a charismatic opponent.",
+    "impact": "The carefully defined geography and human-scale protagonist became an enduring model for contained action thrillers. It also offered a different star persona from the muscle-bound hero of the era.",
+    "sources": [
+      "https://www.bfi.org.uk/lists/10-great-action-movies"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "aliens",
+    "title": "Aliens",
+    "year": "1986",
+    "credits": "James Cameron · Sigourney Weaver",
+    "genre": "Action / science fiction",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 7,
+    "hook": "A sequel that changes genre",
+    "move": "Cameron and Hurd shift Ridley Scott's slow-burn space horror toward a larger-scale action film while retaining Ellen Ripley as the emotional centre.",
+    "impact": "Rather than repeating the first film, the sequel redefines what the fictional world can support and gives a female action lead narrative authority. It is a useful franchise strategy case.",
+    "sources": [
+      "https://catalog.afi.com/Catalog/MovieDetails/68347",
+      "https://www.afi.com/news/gale-anne-hurd-and-aliens-afi-catalog-spotlight/"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "police-story",
+    "title": "Police Story",
+    "year": "1985",
+    "credits": "Jackie Chan · Brigitte Lin, Maggie Cheung",
+    "genre": "Action",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 8,
+    "hook": "Stunts become the storytelling",
+    "move": "Actor-director Jackie Chan combines physical comedy and elaborate martial-arts choreography, with action built around environments and timing.",
+    "impact": "The performers' precision and the visibility of the work helped establish an influential Hong Kong action language that travelled far beyond its home market.",
+    "sources": [
+      "https://www.criterion.com/films/29544",
+      "https://player.bfi.org.uk/subscription/collection/action"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "lethal-weapon",
+    "title": "Lethal Weapon",
+    "year": "1987",
+    "credits": "Richard Donner · Mel Gibson, Danny Glover",
+    "genre": "Action",
+    "edition": 6,
+    "image_type": "action",
+    "panel": 9,
+    "hook": "Contrasting leads create a franchise",
+    "move": "The film puts two detectives with sharply different temperaments at the centre of its action-comedy structure, using their relationship to carry both humour and tension.",
+    "impact": "The partnership makes character dynamics as important to the audience as the set pieces. That repeatable chemistry supports sequel-making more reliably than recreating the first plot.",
+    "sources": [
+      "https://catalog.afi.com/Film/68361-LETHAL-WEAPON"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "speed",
+    "title": "Speed",
+    "year": "1994",
+    "credits": "Jan de Bont · Keanu Reeves, Sandra Bullock",
+    "genre": "Action",
+    "edition": 7,
+    "image_type": "action",
+    "panel": 10,
+    "hook": "A single constraint drives the blockbuster",
+    "move": "The central bus premise gives the film a readily understood rule and a constantly changing series of complications. De Bont makes urban geography part of the drama.",
+    "impact": "Its high-concept structure demonstrates the commercial value of a premise that can be understood in seconds while still sustaining a feature-length story.",
+    "sources": [
+      "https://www.bfi.org.uk/film/f254f42c-ef13-5121-bb47-ed2e916f43b2/speed"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "fury-road",
+    "title": "Mad Max: Fury Road",
+    "year": "2015",
+    "credits": "George Miller · Charlize Theron, Tom Hardy",
+    "genre": "Action / science fiction",
+    "edition": 9,
+    "image_type": "action",
+    "panel": 11,
+    "hook": "Practical spectacle meets digital refinement",
+    "move": "Miller returns to the franchise with a pursuit-led narrative built around Furiosa, combining elaborate physical stunt work with modern visual-effects refinement.",
+    "impact": "It demonstrates how new filmmaking technology can enhance rather than replace the physical clarity of action. The strong central character gives the spectacle emotional purpose.",
+    "sources": [
+      "https://www.bfi.org.uk/sight-and-sound/reviews/review-mad-max-fury-road",
+      "https://www.bfi.org.uk/film/7f89e1b7-5098-53a9-9813-b49d4ef48962/mad-max-fury-road"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "matrix",
+    "title": "The Matrix",
+    "year": "1999",
+    "credits": "Lana and Lilly Wachowski · Keanu Reeves, Carrie-Anne Moss",
+    "genre": "Action / science fiction",
+    "edition": 7,
+    "image_type": "action",
+    "panel": 12,
+    "hook": "Action reimagined by digital technique",
+    "move": "Combining martial arts, philosophy and digital visual effects, The Matrix uses manipulated screen time to turn an abstract virtual-world idea into an instantly readable visual experience.",
+    "impact": "Its action vocabulary made digital technique part of popular storytelling and an immediately recognisable element of the film's identity.",
+    "sources": [
+      "../edition-07/#fil-010"
+    ],
+    "core_id": "fil-010"
+  },
+  {
+    "id": "john-wick",
+    "title": "John Wick",
+    "year": "2014",
+    "credits": "Chad Stahelski · Keanu Reeves",
+    "genre": "Action",
+    "edition": 9,
+    "image_type": "action",
+    "panel": 13,
+    "hook": "The stunt team becomes a creative force",
+    "move": "The film brings stunt expertise to the foreground, favouring sustained, readable choreography and a stylised underworld with its own rules.",
+    "impact": "It renewed the argument that audiences want to see performers and spatial continuity, and created a franchise whose world-building is inseparable from its action design.",
+    "sources": [
+      "https://www.bfi.org.uk/lists/great-action-film-every-year-1924-now"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "crouching-tiger",
+    "title": "Crouching Tiger, Hidden Dragon",
+    "year": "2000",
+    "credits": "Ang Lee · Michelle Yeoh, Chow Yun-fat, Zhang Ziyi",
+    "genre": "Action",
+    "edition": 8,
+    "image_type": "action",
+    "panel": 14,
+    "hook": "Wuxia reaches a global prestige audience",
+    "move": "Ang Lee treats martial-arts movement as emotional expression within a romantic drama, while Yuen Woo-ping's choreography brings a distinctive physical vocabulary to the screen.",
+    "impact": "The international success of a Chinese-language martial-arts film challenged assumptions about what subtitled cinema could achieve commercially and artistically.",
+    "sources": [
+      "../edition-08/#fil-056"
+    ],
+    "core_id": "fil-056"
+  },
+  {
+    "id": "top-gun-maverick",
+    "title": "Top Gun: Maverick",
+    "year": "2022",
+    "credits": "Joseph Kosinski · Tom Cruise, Miles Teller",
+    "genre": "Action",
+    "edition": 10,
+    "image_type": "action",
+    "panel": 15,
+    "hook": "The cinema event becomes the proposition",
+    "move": "Kosinski builds the sequel around aerial performances, practical photography and the physical experience of flying, while making the returning star's age part of the story.",
+    "impact": "The film's large-screen appeal is a compelling example of differentiating a theatrical experience through craft, rather than relying solely on nostalgia for an established brand.",
+    "sources": [
+      "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=top-gun-maverick-imax-2025"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "terminator-2",
+    "title": "Terminator 2: Judgment Day",
+    "year": "1991",
+    "credits": "James Cameron · Arnold Schwarzenegger, Linda Hamilton",
+    "genre": "Action / science fiction",
+    "edition": 7,
+    "image_type": "core",
+    "panel": 0,
+    "hook": "Digital effects become central to character",
+    "move": "Cameron recasts the original antagonist as a protector and builds a new villain around fluid digital transformation alongside practical effects.",
+    "impact": "The effects define the story rather than merely decorating it; the reversal of Schwarzenegger's persona also shows the possibilities of a sequel that changes character roles.",
+    "sources": [
+      "../edition-07/#fil-047"
+    ],
+    "core_id": "fil-047"
+  },
+  {
+    "id": "alien",
+    "title": "Alien",
+    "year": "1979",
+    "credits": "Ridley Scott · Sigourney Weaver",
+    "genre": "Science fiction / horror",
+    "edition": 5,
+    "image_type": "scifi",
+    "panel": 0,
+    "hook": "Space becomes a lived-in haunted house",
+    "move": "Scott combines a blue-collar commercial spacecraft, claustrophobic production design and the tension of a horror film, rather than presenting space as a clean technological utopia.",
+    "impact": "Its lived-in environment and human-scale fears helped expand the vocabulary of cinematic science fiction, and Ripley's role became the centre of an enduring franchise.",
+    "sources": [
+      "https://www.afi.com/news/alien-afi-movie-club-2/",
+      "https://www.bfi.org.uk/lists/10-great-sci-fi-horror-films"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "blade-runner",
+    "title": "Blade Runner",
+    "year": "1982",
+    "credits": "Ridley Scott · Harrison Ford, Rutger Hauer",
+    "genre": "Science fiction",
+    "edition": 6,
+    "image_type": "scifi",
+    "panel": 1,
+    "hook": "The future as an urban noir",
+    "move": "Scott combines detective-film traditions, a dense future Los Angeles and Syd Mead's visual design with questions about artificial life and human identity.",
+    "impact": "Its enduring visual language makes world-building a form of argument: the city itself tells the viewer how technology, commerce and inequality shape human lives.",
+    "sources": [
+      "https://www.bfi.org.uk/film/ec064a2a-f7a8-536a-afa2-ed076aad151f/blade-runner",
+      "https://www.afi.com/news/blade-runner-afi-movie-club/"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "the-thing",
+    "title": "The Thing",
+    "year": "1982",
+    "credits": "John Carpenter · Kurt Russell",
+    "genre": "Science fiction / horror",
+    "edition": 6,
+    "image_type": "scifi",
+    "panel": 2,
+    "hook": "Practical effects make uncertainty visible",
+    "move": "Carpenter isolates his characters in Antarctica and uses Rob Bottin's creature effects to dramatise the impossibility of knowing who can be trusted.",
+    "impact": "The movie's later critical reappraisal illustrates how ambitious practical effects and uncompromising atmosphere can build a film's reputation well beyond its first theatrical run.",
+    "sources": [
+      "https://www.bfi.org.uk/film/0123a4ec-0162-5556-b29d-fc07d9f5aef4/the-thing"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "close-encounters",
+    "title": "Close Encounters of the Third Kind",
+    "year": "1977",
+    "credits": "Steven Spielberg · Richard Dreyfuss",
+    "genre": "Science fiction",
+    "edition": 5,
+    "image_type": "scifi",
+    "panel": 3,
+    "hook": "Contact becomes wonder rather than invasion",
+    "move": "Spielberg builds first contact as a mystery of communication and human curiosity, using light, sound and scale to create the experience of discovery.",
+    "impact": "The film offers an alternative to science fiction built around combat. Its spectacle is directed toward awe and connection, making emotion part of the genre's appeal.",
+    "sources": [
+      "https://www.bfi.org.uk/features/why-i-love-close-encounters-third-kind"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "back-to-the-future",
+    "title": "Back to the Future",
+    "year": "1985",
+    "credits": "Robert Zemeckis · Michael J. Fox, Christopher Lloyd",
+    "genre": "Science fiction / comedy",
+    "edition": 6,
+    "image_type": "scifi",
+    "panel": 4,
+    "hook": "The time-travel idea becomes personal",
+    "move": "Zemeckis and co-writer Bob Gale make altering the past a problem of family relationships. The mechanics of time travel become part of a comedy structured around cause and effect.",
+    "impact": "It demonstrates that science-fiction concepts can work as accessible popular entertainment when their consequences are clear, personal and emotionally meaningful.",
+    "sources": [
+      "https://www.bfi.org.uk/film/f82daa16-4dbf-5ab8-813b-2143362206d9/back-to-the-future"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "robocop",
+    "title": "RoboCop",
+    "year": "1987",
+    "credits": "Paul Verhoeven · Peter Weller, Nancy Allen",
+    "genre": "Science fiction / action",
+    "edition": 6,
+    "image_type": "scifi",
+    "panel": 5,
+    "hook": "Action spectacle doubles as social satire",
+    "move": "Verhoeven wraps questions of privatised public services, media and human identity around a cyborg police story, using deliberately exaggerated corporate and commercial imagery.",
+    "impact": "The film is an example of a mainstream action premise carrying political commentary. The machinery of the world becomes part of the film's critique, rather than neutral decoration.",
+    "sources": [
+      "https://www.bfi.org.uk/lists/five-films-watch-if-you-love-robocop",
+      "https://www.bfi.org.uk/film/531da7bc-ea13-57f2-997c-ebf02239623d/robocop"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "et",
+    "title": "E.T. the Extra-Terrestrial",
+    "year": "1982",
+    "credits": "Steven Spielberg · Henry Thomas, Drew Barrymore",
+    "genre": "Science fiction",
+    "edition": 6,
+    "image_type": "scifi",
+    "panel": 6,
+    "hook": "The alien encounter becomes a family story",
+    "move": "Spielberg places an extraordinary visitor in a recognisable suburban setting and tells the encounter through children's emotions, with a tactile creature design.",
+    "impact": "The film illustrates how science fiction can unite family audiences through empathy. The technological and visual achievement serves a story of friendship and separation.",
+    "sources": [
+      "https://www.afi.com/news/e-t-the-extra-terrestrial-afi-movie-club/"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "interstellar",
+    "title": "Interstellar",
+    "year": "2014",
+    "credits": "Christopher Nolan · Matthew McConaughey, Anne Hathaway",
+    "genre": "Science fiction",
+    "edition": 9,
+    "image_type": "scifi",
+    "panel": 7,
+    "hook": "Cosmic scale meets family time",
+    "move": "Nolan builds a large-format space epic around relativity, exploration and the relationship between a father and daughter, giving time itself an emotional consequence.",
+    "impact": "It makes complex concepts accessible through human stakes and theatrical scale, showing why scientific speculation need not be detached from personal storytelling.",
+    "sources": [
+      "https://www.bfi.org.uk/film/b07de850-8dd4-5fe1-a1e1-8d27fec041c1/interstellar",
+      "https://player.bfi.org.uk/rentals/film/watch-interstellar-2014-online"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "arrival",
+    "title": "Arrival",
+    "year": "2016",
+    "credits": "Denis Villeneuve · Amy Adams, Jeremy Renner",
+    "genre": "Science fiction",
+    "edition": 9,
+    "image_type": "scifi",
+    "panel": 8,
+    "hook": "Language becomes the engine of first contact",
+    "move": "Adapted from Ted Chiang's story, the film centres a linguist's attempt to communicate with visitors and builds its narrative around perception, memory and time.",
+    "impact": "Its premise makes understanding rather than defeating the unknown central to suspense. That is a distinct alternative to a familiar science-fiction invasion story.",
+    "sources": [
+      "https://player.bfi.org.uk/rentals/film/watch-arrival-2016-online"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "dune",
+    "title": "Dune: Part One",
+    "year": "2021",
+    "credits": "Denis Villeneuve · Timothée Chalamet, Rebecca Ferguson",
+    "genre": "Science fiction",
+    "edition": 10,
+    "image_type": "scifi",
+    "panel": 9,
+    "hook": "World-building becomes a large-screen experience",
+    "move": "Villeneuve adapts Frank Herbert's dense novel by dedicating a feature to the first portion of the story, making landscape, architecture and sound part of the world.",
+    "impact": "It is a modern franchise case in which scale and atmosphere provide orientation to a complicated political universe, and patience with the material becomes part of the creative proposition.",
+    "sources": [
+      "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=dune-part-one-imax"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "ex-machina",
+    "title": "Ex Machina",
+    "year": "2015",
+    "credits": "Alex Garland · Alicia Vikander, Domhnall Gleeson",
+    "genre": "Science fiction",
+    "edition": 9,
+    "image_type": "scifi",
+    "panel": 10,
+    "hook": "AI becomes an intimate ethical drama",
+    "move": "Garland sets questions of machine consciousness, power and manipulation inside an isolated research environment, making a handful of characters carry the speculative premise.",
+    "impact": "The film demonstrates that science fiction can create extraordinary visual effects and intellectual tension at an intimate scale. A24 records its 2015 release; it won the Academy Award for visual effects.",
+    "sources": [
+      "https://a24films.com/films/ex-machina",
+      "https://www.oscars.org/oscars/ceremonies/2016"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "inception",
+    "title": "Inception",
+    "year": "2010",
+    "credits": "Christopher Nolan · Leonardo DiCaprio, Joseph Gordon-Levitt",
+    "genre": "Science fiction / action",
+    "edition": 9,
+    "image_type": "scifi",
+    "panel": 11,
+    "hook": "A complex idea becomes blockbuster spectacle",
+    "move": "Nolan uses nested dreams and carefully staged action to turn the architecture of the mind into the geography of a thriller.",
+    "impact": "The film's popular appeal challenges the assumption that big commercial movies must have simple narratives. Its visual rules help audiences follow an abstract concept.",
+    "sources": [
+      "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "apocalypse-now",
+    "title": "Apocalypse Now",
+    "year": "1979",
+    "credits": "Francis Ford Coppola · Martin Sheen, Marlon Brando",
+    "genre": "Director's lens / war drama",
+    "edition": 5,
+    "image_type": "director-coppola",
+    "panel": 0,
+    "hook": "Auteur ambition on an epic scale",
+    "move": "Coppola transposes Joseph Conrad's Heart of Darkness into a Vietnam War story and pursues an intensely subjective visual and sonic experience despite a notoriously difficult production.",
+    "impact": "It raises a lasting question for filmmakers and financiers: when does accepting creative and production risk enable a distinctive film that a safer process could not achieve?",
+    "sources": [
+      "https://www.bfi.org.uk/film/732cc9f4-21a6-5356-bb18-9130f750f332/apocalypse-now"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "taxi-driver",
+    "title": "Taxi Driver",
+    "year": "1976",
+    "credits": "Martin Scorsese · Robert De Niro, Jodie Foster",
+    "genre": "Director's lens / drama",
+    "edition": 5,
+    "image_type": "director-scorsese",
+    "panel": 0,
+    "hook": "The city through a troubled viewpoint",
+    "move": "Scorsese and screenwriter Paul Schrader bring subjective noir techniques to contemporary New York, using lighting, atmosphere and performance to build a disquieting portrait.",
+    "impact": "The film's distinctive viewpoint shows how cinematography and sound can make a place feel like an extension of a character without requiring the audience to endorse that character.",
+    "sources": [
+      "https://www.bfi.org.uk/film/d964bfb7-729b-5181-85f8-35b1bd3a21a3/taxi-driver"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "goodfellas",
+    "title": "Goodfellas",
+    "year": "1990",
+    "credits": "Martin Scorsese · Ray Liotta, Robert De Niro, Joe Pesci",
+    "genre": "Director's lens / crime",
+    "edition": 7,
+    "image_type": "director-scorsese",
+    "panel": 0,
+    "hook": "Editing makes the rise and fall visceral",
+    "move": "Scorsese employs narration, energetic editing, shifts in musical and visual rhythm, and performances that draw us close to a criminal world before exposing its cost.",
+    "impact": "It is a masterclass in how a film's form can evoke excitement and then undermine it. Technique is used to create moral complexity rather than a detached chronicle.",
+    "sources": [
+      "https://www.bfi.org.uk/film/b573c997-0970-5531-8f89-b193e2f8b143/goodfellas"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "fargo",
+    "title": "Fargo",
+    "year": "1996",
+    "credits": "Joel and Ethan Coen · Frances McDormand, William H. Macy",
+    "genre": "Director's lens / crime",
+    "edition": 7,
+    "image_type": "director-coen",
+    "panel": 0,
+    "hook": "Dark comedy meets moral warmth",
+    "move": "The Coens place a crime story amid the ordinary routines of the snowy Midwest, contrasting greed and absurdity with Marge Gunderson's steady decency.",
+    "impact": "Its unusual tone shows how a specific sense of place, character and humour can distinguish a film within familiar genre conventions.",
+    "sources": [
+      "https://www.bfi.org.uk/lists/10-great-films-set-winter"
+    ],
+    "core_id": null
+  },
+  {
+    "id": "no-country",
+    "title": "No Country for Old Men",
+    "year": "2007",
+    "credits": "Joel and Ethan Coen · Tommy Lee Jones, Javier Bardem",
+    "genre": "Director's lens / crime",
+    "edition": 8,
+    "image_type": "director-coen",
+    "panel": 0,
+    "hook": "Suspense through restraint",
+    "move": "The Coens adapt Cormac McCarthy's novel with a spare approach to dialogue, landscape and suspense, making the conventions of a western feel uncertain.",
+    "impact": "It demonstrates the force of leaving some questions unanswered. The filmmaking resists easy closure and makes atmosphere, silence and moral uncertainty part of its identity.",
+    "sources": [
+      "https://www.bfi.org.uk/film/d62b616d-4c73-53da-ae06-ff65f2fed020/no-country-for-old-men"
+    ],
+    "core_id": null
+  }
+]
