@@ -59,8 +59,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .fcase summary::-webkit-details-marker{display:none}
 .fcase summary::marker{content:""}
 .fcase summary:hover,.fcase[open] summary{background:#eae5d8}
-.fcase summary .case-photo{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#25231e}
-.fcase summary .case-photo.portrait{object-fit:contain}
+.fcase summary .case-photo{display:block;width:100%;height:auto;min-width:0;aspect-ratio:16/10;object-fit:cover;background:#25231e}
+.fcase summary .case-photo.portrait{object-fit:contain;width:50%;aspect-ratio:4/5;justify-self:center;background:transparent}
 .fcase summary .case-label{min-width:0}
 .fcase .t{display:block;font:normal clamp(1.45rem,2.7vw,2.35rem)/1.1 var(--serif);letter-spacing:-.025em}
 .fcase .yr{display:block;color:#9d4828;font:bold .75rem/1.4 var(--sans);letter-spacing:.12em;margin-bottom:.25rem}
@@ -191,7 +191,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .core-links a{border-bottom:1px solid #554b3c;padding:.5rem 0;font:.93rem/1.4 var(--sans)}
 .spot-source-list{margin:1rem 0;color:#d2c9b8;font:.86rem/1.6 var(--sans);padding-left:1.1rem}
 .spot-source-list li{margin:.45rem 0}
-@media(min-width:1050px){#predator{grid-column:span 2}#predator .spot-art{aspect-ratio:3/1.5}}
+@media(min-width:1050px){#predator{grid-column:span 2}#predator .spot-art{aspect-ratio:3/2}}
 @media(max-width:850px){.spot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spot-mast{grid-template-columns:1fr 1fr}.curator-teaser{grid-template-columns:.9fr 1fr}.teaser-art{min-height:15rem}.director-grid{grid-template-columns:1fr}.spot-section-head{grid-template-columns:1fr;gap:.2rem}}
 @media(max-width:600px){.curator-teaser,.spot-mast{grid-template-columns:1fr}.teaser-art{aspect-ratio:2/1;min-height:0}.teaser-copy h2{font-size:2.5rem}.spot-mast-art{max-width:100%;aspect-ratio:1.55}.spot-mast h1{font-size:clamp(3.5rem,15vw,5.3rem)}.spot-stats{gap:.65rem;font-size:.73rem}.spot-stats strong{font-size:1.9rem}.spot-grid{grid-template-columns:1fr}.edition-focus-list{grid-template-columns:1fr}.core-links{grid-template-columns:1fr 1fr}.director-card{grid-template-columns:6.5rem 1fr;padding:.85rem;gap:.85rem}.spot-section h2{font-size:2.65rem}.spot-card h3{font-size:1.95rem}.spot-mast-credit{font-size:.6rem}}
 
@@ -260,4 +260,35 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .expanded-row small{color:var(--muted);font-size:.75rem}
 @media(min-width:57rem){.edition-bar>.edition-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:850px){.genre-grid,.genre-study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-mast{grid-template-columns:1.05fr .95fr}.genre-mast h1{font-size:clamp(2.8rem,6vw,4.6rem)}}
-@media(max-width:600px){.genre-mast,.featured-study,.genre-filter,.archive-expansion-teaser{grid-template-columns:1fr}.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.genre-tile>div:last-child{padding:.75rem}.genre-tile h2{font-size:1.45rem}.genre-tile p:not(.spot-meta){font-size:.78rem}.genre-tile .spot-meta{font-size:.58rem}.genre-study-grid,.era-links{grid-template-columns:1fr}.genre-mast h1{font-size:clamp(3rem,11vw,4.7rem)}.genre-mast figure{max-width:100%;width:min(100%,520px)}.featured-study>div:first-child{max-width:100%}.collection-principle h2{font-size:2.25rem}.expansion-montage{max-height:17rem}.expansion-montage .genre-art{aspect-ratio:1.6;background-size:400% 300%}.genre-stats{gap:.65rem}.chapter-breadcrumb{padding-top:1rem}}
+@media(max-width:600px){.genre-mast,.featured-study,.genre-filter,.archive-expansion-teaser{grid-template-columns:1fr}.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.genre-tile>div:last-child{padding:.75rem}.genre-tile h2{font-size:1.45rem}.genre-tile p:not(.spot-meta){font-size:.78rem}.genre-tile .spot-meta{font-size:.58rem}.genre-study-grid,.era-links{grid-template-columns:1fr}.genre-mast h1{font-size:clamp(3rem,11vw,4.7rem)}.genre-mast figure{max-width:100%;width:min(100%,520px)}.featured-study>div:first-child{max-width:100%}.collection-principle h2{font-size:2.25rem}.genre-stats{gap:.65rem}.chapter-breadcrumb{padding-top:1rem}}
+
+/* Give each scene a separate link. Centre-crop a single cell of the
+   contact sheet, keeping the source proportions at all widths. */
+.teaser-art{grid-template-columns:1fr;gap:.7rem;min-height:0;aspect-ratio:auto;align-self:center;padding:1rem}
+.teaser-art:after{display:none}
+.teaser-art>a{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;aspect-ratio:2.65;width:100%;background:none;padding:1rem;color:#fff8e6;font:600 .95rem/1.2 var(--sans);text-decoration:none;text-shadow:0 1px 4px black}
+.teaser-art>a:before,.spot-mast-art>.spot-jungle:before{content:"";position:absolute;left:0;top:50%;width:100%;transform:translateY(-50%);z-index:-2;background:var(--scene) no-repeat;background-size:var(--sheet);background-position:var(--pos);aspect-ratio:var(--ratio)}
+.teaser-jungle,.spot-jungle{--scene:url('action-images/action-atmospheres.webp');--sheet:400% 400%;--pos:0 0;--ratio:3/2}
+.teaser-space{--scene:url('action-images/scifi-atmospheres.webp');--sheet:400% 300%;--pos:100% 50%;--ratio:9/8}
+.teaser-art>a:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#080907da);z-index:-1}
+.teaser-art>a:is(:focus-visible,:hover){outline:2px solid #e4b04d;outline-offset:2px;text-decoration:underline;text-underline-offset:.25em}
+.spot-mast-art{display:block;aspect-ratio:3/2}
+.spot-mast-art>.spot-jungle{position:absolute;inset:0;background:none}
+.spot-mast-art>.spot-space{display:none}
+.genre-mast figure img,.director-card img,.spot-photo{height:auto;max-width:100%}
+.genre-art,.spot-art{align-self:start}
+.row>span:last-child,.fcase .case-label,.fcase .c,.teaser-copy,.genre-tile,.genre-study,.director-card>div{min-width:0;overflow-wrap:anywhere}
+.row{grid-template-columns:4.4rem minmax(0,1fr)}
+#q{max-width:100%;box-sizing:border-box}
+@media(max-width:850px){
+ .curator-teaser{grid-template-columns:1fr}
+ .teaser-art{grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:0}
+ .teaser-art>a{aspect-ratio:1.65}
+}
+@media(max-width:540px){
+ .teaser-art{grid-template-columns:1fr}
+ .teaser-art>a{aspect-ratio:2.35;padding:.8rem}
+ .teaser-copy h2{font-size:clamp(1.85rem,8vw,2.5rem)}
+ .row{grid-template-columns:3rem minmax(0,1fr);gap:.65rem}
+ .row>span:last-child{font-size:1.1rem}
+}
