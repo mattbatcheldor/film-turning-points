@@ -41,3 +41,6 @@ Added 256 new original editorial studies, creating 387 unique searchable archive
 [Case data](collection/cases.json) · [Source register](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv)
 
 Illustration: assets/genre-images/cinema-atmospheres.webp contains 12 original AI-generated chapter mood images, not film stills.
+
+## Comedy and Transformers expansion · 27 December 2026
+Added 32 source-linked studies: 30 comedies and two distinct Transformers films (1986 animated feature and 2007 live-action franchise adaptation). Overall archive now contains 419 unique entries: 100 core cases, 31 existing companions, 288 genre studies. Comedy & musicals contains 43 new genre studies; animation contains 14; action contains 22. The 1986 and 2007 cases are cross-linked with science fiction and action without duplicating case IDs. The two requested films receive prominent chapter features. Dates follow release-year conventions; interpretations remain editorial and individual claim-level research is ongoing.

@@ -5974,5 +5974,747 @@
     ],
     "status": "Source-linked study",
     "path": "collection/western/#brokeback-mountain"
+  },
+  {
+    "id": "amazon-women-on-the-moon",
+    "title": "Amazon Women on the Moon",
+    "year": 1987,
+    "credits": "Joe Dante, Carl Gottlieb, Peter Horton, John Landis, Robert K. Weiss",
+    "genre": "musical",
+    "subgenre": "Cult comedy · sketch anthology · science-fiction parody",
+    "hook": "Television itself becomes the joke",
+    "move": "A deliberately disjointed late-night broadcast links spoof adverts, short sketches and an invented 1950s science-fiction film. The channel-changing structure is part of the comic design.",
+    "impact": "A cult case in cinema's relationship with television: the film turns fragmented media consumption into a creative organising principle. Its contrast with conventional feature plots makes it instructive for sketch, anthology and later short-form comedy.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/57529-AMAZON-WOMEN-ON-THE-MOON",
+        "key": "direct"
+      },
+      {
+        "label": "Universal Pictures · Official film profile",
+        "url": "https://www.universalpicturesathome.com/movies/amazon-women-on-the-moon",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#amazon-women-on-the-moon"
+  },
+  {
+    "id": "the-transformers-the-movie",
+    "title": "The Transformers: The Movie",
+    "year": 1986,
+    "credits": "Nelson Shin · Peter Cullen, Judd Nelson, Leonard Nimoy, Orson Welles",
+    "genre": "animation",
+    "subgenre": "Animated science fiction · action · franchise cinema",
+    "hook": "A television and toy universe becomes a theatrical event",
+    "move": "The animated feature moves an established television story onto the big screen, introducing a new generation of characters and taking consequential risks with familiar heroes.",
+    "impact": "An important case at the intersection of 1980s animation, licensing and serial storytelling. Rather than treating the film simply as a toy advertisement, the study examines how a franchise's emotional stakes can outgrow its commercial origins.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/5646af20-1078-5db7-9c2c-ddbe849714d1/the-transformers-the-movie",
+        "key": "direct"
+      },
+      {
+        "label": "University of East Anglia · Research on the Transformers franchise",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/47858/1/2013UnderwoodDWMAbyResearch.pdf#page=105",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/animation/#the-transformers-the-movie"
+  },
+  {
+    "id": "transformers",
+    "title": "Transformers",
+    "year": 2007,
+    "credits": "Michael Bay · Shia LaBeouf, Megan Fox",
+    "genre": "action",
+    "subgenre": "Action · science fiction · franchise cinema",
+    "hook": "Digital characters transform an established brand",
+    "move": "Live-action location photography and Industrial Light & Magic's digitally constructed mechanical characters reimagine the animated and toy franchise as a large-scale effects film.",
+    "impact": "The film is a complementary study of how adaptable intellectual property, visual effects and international blockbuster production reshape a familiar entertainment brand; it belongs to a different continuity from the 1986 animated film.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/8c09532c-63ec-53dd-af7e-32bae29978ee/transformers",
+        "key": "direct"
+      },
+      {
+        "label": "Industrial Light & Magic · Visual effects project",
+        "url": "https://www.ilm.com/vfx/transformers/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/action/#transformers"
+  },
+  {
+    "id": "the-kentucky-fried-movie",
+    "title": "The Kentucky Fried Movie",
+    "year": 1977,
+    "credits": "John Landis · Jim Abrahams, David Zucker, Jerry Zucker",
+    "genre": "musical",
+    "subgenre": "Cult comedy · sketch anthology",
+    "hook": "Sketch comedy displaces the continuous plot",
+    "move": "An assortment of parodies, fake broadcasts and a genre-film send-up forms a feature without a single central narrative.",
+    "impact": "A useful precursor to both Amazon Women on the Moon and the filmmakers' later spoof comedies, demonstrating how media literacy can bind a collection of short comic forms.",
+    "edition": 5,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/5f3df530-e1a9-5ed7-8eb8-84ab21ce27fb/the-kentucky-fried-movie",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/56064-THE-KENTUCKYFRIEDMOVIE",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-kentucky-fried-movie"
+  },
+  {
+    "id": "airplane",
+    "title": "Airplane!",
+    "year": 1980,
+    "credits": "Jim Abrahams, David Zucker, Jerry Zucker · Leslie Nielsen",
+    "genre": "musical",
+    "subgenre": "Spoof comedy",
+    "hook": "The serious performance becomes absurd",
+    "move": "Disaster-film conventions are performed with conviction while visual gags, literal interpretations and absurd dialogue contradict their gravity.",
+    "impact": "The film supplies a durable model for spoof cinema: the performers commit to the dramatic premise while the filmmaking systematically dismantles it.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/2ff74179-4dd4-50cd-ac8c-5e95cc99f87a/airplane",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/airplane-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#airplane"
+  },
+  {
+    "id": "the-naked-gun-from-the-files-of-police-squad",
+    "title": "The Naked Gun: From the Files of Police Squad!",
+    "year": 1988,
+    "credits": "David Zucker · Leslie Nielsen, Priscilla Presley",
+    "genre": "musical",
+    "subgenre": "Spoof comedy · police procedural",
+    "hook": "A television sketch language becomes a film franchise",
+    "move": "A deadpan detective, continuously accumulating visual gags and a self-aware procedural structure extend the team's television comedy into a feature.",
+    "impact": "A model of how a distinctive performance and gag-based visual grammar can sustain a recurring theatrical comedy property.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/130fb22c-e202-50d5-81a6-1db43acef653/the-naked-gun-from-the-files-of-police-squad",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-naked-gun-from-the-files-of-police-squad"
+  },
+  {
+    "id": "blazing-saddles",
+    "title": "Blazing Saddles",
+    "year": 1974,
+    "credits": "Mel Brooks · Cleavon Little, Gene Wilder",
+    "genre": "musical",
+    "subgenre": "Western satire · parody",
+    "hook": "The western challenges its own mythology",
+    "move": "Brooks uses the visual and narrative language of the western to expose racism and the artificiality of a familiar Hollywood genre.",
+    "impact": "The film makes parody a vehicle for questioning the cultural assumptions built into classical screen entertainment.",
+    "edition": 5,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/1dc497ba-33d9-53b6-843c-8f474fc1e3bd/blazing-saddles",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/blazing-saddles-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#blazing-saddles"
+  },
+  {
+    "id": "young-frankenstein",
+    "title": "Young Frankenstein",
+    "year": 1974,
+    "credits": "Mel Brooks · Gene Wilder, Madeline Kahn",
+    "genre": "musical",
+    "subgenre": "Horror comedy · parody",
+    "hook": "Genre craft becomes comedy's foundation",
+    "move": "Monochrome photography, lab design and melodramatic performance carefully evoke the tradition being spoofed.",
+    "impact": "The film demonstrates that affectionate technical fidelity can make a parody richer than simply imitating a plot.",
+    "edition": 5,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/0a4cdefa-504b-555e-81c1-3976af0b0d89/young-frankenstein",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/young-frankenstein-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#young-frankenstein"
+  },
+  {
+    "id": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb",
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "year": 1964,
+    "credits": "Stanley Kubrick · Peter Sellers, George C. Scott",
+    "genre": "musical",
+    "subgenre": "Political satire · black comedy",
+    "hook": "Comedy exposes institutional absurdity",
+    "move": "Constrained military spaces, competing institutional procedures and sharply contrasted performances render apocalyptic subject matter absurd.",
+    "impact": "The film exemplifies how dark comedy can interrogate apparently rational systems and their human contradictions.",
+    "edition": 4,
+    "sources": [
+      {
+        "label": "The Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/28822",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/23082-dr-strangeloveorhowilearnedtostopworryingandlovethebomb",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb"
+  },
+  {
+    "id": "the-producers",
+    "title": "The Producers",
+    "year": 1967,
+    "credits": "Mel Brooks · Zero Mostel, Gene Wilder",
+    "genre": "musical",
+    "subgenre": "Black comedy · show-business satire",
+    "hook": "The economics of entertainment becomes the joke",
+    "move": "A scheme built around theatrical failure makes production incentives and audience response central to the comedy.",
+    "impact": "The film turns the contradictions of commercial show business into an enduring comic premise, later reinterpreted for the stage.",
+    "edition": 4,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/the-producers-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-producers"
+  },
+  {
+    "id": "national-lampoon-s-animal-house",
+    "title": "National Lampoon's Animal House",
+    "year": 1978,
+    "credits": "John Landis · John Belushi",
+    "genre": "musical",
+    "subgenre": "Ensemble comedy · campus satire",
+    "hook": "The outsider ensemble challenges authority",
+    "move": "A magazine-associated comedy sensibility moves into a theatrical ensemble film built around irreverent characters and conflict with institutional rules.",
+    "impact": "A commercially influential example of youth-oriented ensemble comedy and the movement of talent between sketch performance, magazines and cinema.",
+    "edition": 5,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/528e8ae8-f98c-5721-a3d2-32d4baeeb18a/national-lampoons-animal-house",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#national-lampoon-s-animal-house"
+  },
+  {
+    "id": "ghostbusters",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "credits": "Ivan Reitman · Bill Murray, Dan Aykroyd, Harold Ramis, Ernie Hudson",
+    "genre": "musical",
+    "subgenre": "Supernatural comedy · science fiction",
+    "hook": "Genre spectacle becomes a small business",
+    "move": "Performers with comedy backgrounds treat spectacular supernatural events as everyday work, supported by elaborate visual effects.",
+    "impact": "A durable hybrid of comedy, fantasy, science-fiction concepts and franchise design, showing how an unusual comedic premise can anchor blockbuster spectacle.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/f5935389-b7c5-57e4-87c2-cedf554d5dca/ghostbusters",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#ghostbusters"
+  },
+  {
+    "id": "beverly-hills-cop",
+    "title": "Beverly Hills Cop",
+    "year": 1984,
+    "credits": "Martin Brest · Eddie Murphy",
+    "genre": "musical",
+    "subgenre": "Action comedy",
+    "hook": "The comedy star reinvents the police thriller",
+    "move": "Murphy's improvisatory energy and fish-out-of-water character shape the rhythm of a conventional investigative action premise.",
+    "impact": "The film demonstrates the commercial and creative power of blending a distinctive comedy star with action conventions.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/6e401566-48e7-543d-b65f-5cb2b74f5361/beverly-hills-cop",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/beverly-hills-cop-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#beverly-hills-cop"
+  },
+  {
+    "id": "trading-places",
+    "title": "Trading Places",
+    "year": 1983,
+    "credits": "John Landis · Eddie Murphy, Dan Aykroyd, Jamie Lee Curtis",
+    "genre": "musical",
+    "subgenre": "Social satire · comedy",
+    "hook": "A comic reversal exposes the social system",
+    "move": "A reversal of fortune uses contrasting performances and settings to ridicule wealth, prejudice and arbitrary status.",
+    "impact": "A vivid example of commercial comedy's ability to question ideas about privilege and opportunity through character and structure.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/229e9430-0de7-5559-858d-4a9d672fd841/trading-places",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#trading-places"
+  },
+  {
+    "id": "raising-arizona",
+    "title": "Raising Arizona",
+    "year": 1987,
+    "credits": "Joel Coen, Ethan Coen · Nicolas Cage, Holly Hunter",
+    "genre": "musical",
+    "subgenre": "Absurdist comedy · crime",
+    "hook": "The camera becomes a comic performer",
+    "move": "Exaggerated camera movement, graphic compositions and highly stylised dialogue bring cartoon energy to a story of flawed domestic aspiration.",
+    "impact": "The film illustrates how auteur cinema can translate visual and rhythmic ingenuity into physical comedy.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/da44a769-a88e-5834-9e2c-cf3f6d3cc95e/raising-arizona",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#raising-arizona"
+  },
+  {
+    "id": "the-big-lebowski",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "credits": "Joel Coen, Ethan Coen · Jeff Bridges, John Goodman, Julianne Moore",
+    "genre": "musical",
+    "subgenre": "Cult comedy · neo-noir",
+    "hook": "The detective formula loses its urgency",
+    "move": "A drifting protagonist enters an elaborate crime-fiction structure whose expectations he persistently frustrates.",
+    "impact": "The film transforms noir into an exploration of personality and absurdity, making character, dialogue and repeat viewing central to its cult identity.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/7ac593c9-2475-5480-ab6c-0cb2f446a336/the-big-lebowski",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-big-lebowski"
+  },
+  {
+    "id": "planes-trains-and-automobiles",
+    "title": "Planes, Trains and Automobiles",
+    "year": 1987,
+    "credits": "John Hughes · Steve Martin, John Candy",
+    "genre": "musical",
+    "subgenre": "Road comedy · buddy film",
+    "hook": "Physical inconvenience reveals character",
+    "move": "Transportation failures and contrasting comic personas are gradually recontextualised through loneliness and compassion.",
+    "impact": "The film demonstrates how a broad studio road comedy can earn emotional depth through carefully paced shifts in audience perception.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/57780-PLANES-TRAINSANDAUTOMOBILES",
+        "key": "direct"
+      },
+      {
+        "label": "Paramount · Official film profile",
+        "url": "https://www.paramount.com/movies/planes-trains-and-automobiles",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#planes-trains-and-automobiles"
+  },
+  {
+    "id": "a-fish-called-wanda",
+    "title": "A Fish Called Wanda",
+    "year": 1988,
+    "credits": "Charles Crichton · John Cleese, Jamie Lee Curtis, Kevin Kline, Michael Palin",
+    "genre": "musical",
+    "subgenre": "Crime comedy · farce",
+    "hook": "Contrasting performance styles drive farce",
+    "move": "An international ensemble combines British embarrassment, physical comedy, deliberate misunderstandings and an intricate crime premise.",
+    "impact": "A study of how carefully balanced comic characters can turn a changing plot into a precise performance machine.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/fccf985b-0771-5f0b-a69e-4354943119f2/a-fish-called-wanda",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#a-fish-called-wanda"
+  },
+  {
+    "id": "monty-python-s-life-of-brian",
+    "title": "Monty Python's Life of Brian",
+    "year": 1979,
+    "credits": "Terry Jones · Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Michael Palin",
+    "genre": "musical",
+    "subgenre": "Satire · historical comedy",
+    "hook": "The crowd becomes a subject of satire",
+    "move": "Absurd debates and contradictory group behaviour are staged against an apparently serious ancient historical world.",
+    "impact": "The film shows how comedy can question received authority and collective behaviour, rather than target belief itself as a simple joke.",
+    "edition": 5,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/fb7c3b1c-0fbf-5377-84f1-455e98df7966/monty-pythons-life-of-brian",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#monty-python-s-life-of-brian"
+  },
+  {
+    "id": "bringing-up-baby",
+    "title": "Bringing Up Baby",
+    "year": 1938,
+    "credits": "Howard Hawks · Katharine Hepburn, Cary Grant",
+    "genre": "musical",
+    "subgenre": "Screwball comedy",
+    "hook": "Social order is undone through rhythm",
+    "move": "Rapid exchanges, overlapping physical mishaps and opposing personalities make the central relationship a continuously evolving comic conflict.",
+    "impact": "A touchstone of screwball cinema in which romantic compatibility emerges from speed, disruption and shared improvisation.",
+    "edition": 2,
+    "sources": [
+      {
+        "label": "The Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/29010-bringing-up-baby",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#bringing-up-baby"
+  },
+  {
+    "id": "his-girl-friday",
+    "title": "His Girl Friday",
+    "year": 1940,
+    "credits": "Howard Hawks · Cary Grant, Rosalind Russell",
+    "genre": "musical",
+    "subgenre": "Screwball comedy · newsroom satire",
+    "hook": "Dialogue becomes a form of action",
+    "move": "Fast, overlapping dialogue and an adaptation that casts the reporter as a woman make professional rivalry inseparable from romance.",
+    "impact": "The film demonstrates the expressive possibilities of sophisticated sound-era comic timing and gendered professional relationships.",
+    "edition": 3,
+    "sources": [
+      {
+        "label": "The Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/27903-his-girl-friday",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/4331-his-girlfriday",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#his-girl-friday"
+  },
+  {
+    "id": "duck-soup",
+    "title": "Duck Soup",
+    "year": 1933,
+    "credits": "Leo McCarey · Marx Brothers",
+    "genre": "musical",
+    "subgenre": "Political satire · anarchic comedy",
+    "hook": "The sound comedy disrupts authority",
+    "move": "Verbal play and meticulously timed physical gags undermine the solemn conventions of government, diplomacy and prestige.",
+    "impact": "It demonstrates how cinema can combine the inherited rhythms of stage comedy with a deeply absurd critique of institutions.",
+    "edition": 2,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/ba67a595-900e-53d7-a9fc-7e7e1a1637fd/duck-soup",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#duck-soup"
+  },
+  {
+    "id": "the-great-dictator",
+    "title": "The Great Dictator",
+    "year": 1940,
+    "credits": "Charles Chaplin",
+    "genre": "musical",
+    "subgenre": "Political satire",
+    "hook": "The silent comic confronts political power through speech",
+    "move": "Chaplin combines familiar physical pantomime with the expressive possibilities of fully spoken performance.",
+    "impact": "The film marks a consequential change in Chaplin's creative method and shows how a popular screen persona can carry direct moral and political expression.",
+    "edition": 3,
+    "sources": [
+      {
+        "label": "The Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/27605-the-great-dictator",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/the-great-dictator-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-great-dictator"
+  },
+  {
+    "id": "playtime",
+    "title": "PlayTime",
+    "year": 1967,
+    "credits": "Jacques Tati",
+    "genre": "musical",
+    "subgenre": "Visual comedy · modernist cinema",
+    "hook": "Architecture becomes the comic protagonist",
+    "move": "Wide compositions choreograph people, reflections, sounds and modernist spaces without a consistently dominant central character.",
+    "impact": "The film challenges conventional comic framing by inviting the audience to discover gags across a carefully organised visual field.",
+    "edition": 4,
+    "sources": [
+      {
+        "label": "The Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/651-playtime",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#playtime"
+  },
+  {
+    "id": "four-weddings-and-a-funeral",
+    "title": "Four Weddings and a Funeral",
+    "year": 1994,
+    "credits": "Mike Newell · Hugh Grant, Andie MacDowell",
+    "genre": "musical",
+    "subgenre": "Romantic comedy · British cinema",
+    "hook": "Social rituals structure a romantic ensemble",
+    "move": "Repeated communal occasions organise a group of relationships through changes in perspective, mood and time.",
+    "impact": "A landmark of contemporary British romantic comedy and a model of how locally specific humour and an ensemble can find an international audience.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "Film4 · Official production profile",
+        "url": "https://www.film4productions.com/productions/1994/four-weddings-and-funeral",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#four-weddings-and-a-funeral"
+  },
+  {
+    "id": "shaun-of-the-dead",
+    "title": "Shaun of the Dead",
+    "year": 2004,
+    "credits": "Edgar Wright · Simon Pegg, Nick Frost",
+    "genre": "musical",
+    "subgenre": "Horror comedy",
+    "hook": "Genre convention meets everyday routine",
+    "move": "Graphic editing, recurring motifs and familiar suburban routines join zombie horror with a story about emotional responsibility.",
+    "impact": "The film demonstrates how precise comedic filmmaking can engage a genre affectionately while using its conventions to explore ordinary lives.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/0383aa74-8126-56a4-aeb4-ebb600a35065/shaun-of-the-dead",
+        "key": "direct"
+      },
+      {
+        "label": "British Council · UK film database",
+        "url": "https://filmsandfestivals.britishcouncil.org/projects/shaun-of-the-dead",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#shaun-of-the-dead"
+  },
+  {
+    "id": "bridesmaids",
+    "title": "Bridesmaids",
+    "year": 2011,
+    "credits": "Paul Feig · Kristen Wiig, Maya Rudolph, Melissa McCarthy",
+    "genre": "musical",
+    "subgenre": "Ensemble comedy",
+    "hook": "The women-led studio comedy gains new scope",
+    "move": "Friendship, economic insecurity and uncomfortable physical comedy are combined in an ensemble built around a flawed protagonist.",
+    "impact": "An important commercial and creative example of broad contemporary studio comedy centred on complex women rather than a narrowly idealised romantic outcome.",
+    "edition": 9,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/6aa5e4b1-3c21-543d-aa51-a0d594908b9f/bridesmaids",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#bridesmaids"
+  },
+  {
+    "id": "borat",
+    "title": "Borat",
+    "year": 2006,
+    "credits": "Larry Charles · Sacha Baron Cohen",
+    "genre": "musical",
+    "subgenre": "Mockumentary · satire",
+    "hook": "Character performance meets unscripted encounters",
+    "move": "A fabricated documentary persona interacts with real environments and participants, combining staged narrative with unpredictable social encounters.",
+    "impact": "The film demonstrates the provocative potential and ethical difficulties of using fictional performance in ostensibly documentary situations.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/9ef23953-85fa-590e-b539-b7f7c0ecab98/borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/moviedetails/54826",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#borat"
+  },
+  {
+    "id": "the-blues-brothers",
+    "title": "The Blues Brothers",
+    "year": 1980,
+    "credits": "John Landis · John Belushi, Dan Aykroyd",
+    "genre": "musical",
+    "subgenre": "Music comedy · action comedy",
+    "hook": "A sketch becomes a music-led feature",
+    "move": "A pair of recurring television characters anchors an extravagant comedy in which celebrated musical performers are integral to the film's identity.",
+    "impact": "It exemplifies the cross-media journey from television sketch to cinema, and shows how comedy, music culture and physical spectacle can support one another.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/3f602ee7-57a8-5b44-a14a-4a743d739127/the-blues-brothers",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#the-blues-brothers"
+  },
+  {
+    "id": "spaceballs",
+    "title": "Spaceballs",
+    "year": 1987,
+    "credits": "Mel Brooks · Bill Pullman, John Candy, Rick Moranis",
+    "genre": "musical",
+    "subgenre": "Science-fiction comedy · franchise parody",
+    "hook": "Merchandising becomes the object of satire",
+    "move": "The film uses familiar space-opera conventions, exaggerated visual designs and jokes about commercialisation.",
+    "impact": "A revealing counterpoint to franchise expansion: popular cinema can turn the business of selling stories and products into comic subject matter.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/57824-SPACEBALLS",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#spaceballs"
+  },
+  {
+    "id": "9-to-5",
+    "title": "9 to 5",
+    "year": 1980,
+    "credits": "Colin Higgins · Jane Fonda, Lily Tomlin, Dolly Parton",
+    "genre": "musical",
+    "subgenre": "Workplace satire · ensemble comedy",
+    "hook": "Workplace inequality becomes mainstream comedy",
+    "move": "Three distinct performers anchor the story's imaginative challenges to an unfair office hierarchy.",
+    "impact": "A model of how popular comedy can open conversations about the structure of work and gendered power through collective protagonism.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/34d4691a-d2c3-55b8-b95f-23dcd35a6d1d/nine-to-five",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#9-to-5"
+  },
+  {
+    "id": "tootsie",
+    "title": "Tootsie",
+    "year": 1982,
+    "credits": "Sydney Pollack · Dustin Hoffman, Jessica Lange",
+    "genre": "musical",
+    "subgenre": "Comedy · show-business satire",
+    "hook": "A screen persona exposes professional expectations",
+    "move": "A struggling actor's invented identity turns the working practices of television into a setting for comic reversals.",
+    "impact": "The film examines performance, employment and social assumptions through the contrast between a made-up public persona and its consequences.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/25b07eca-8ff8-53cf-8abd-282ec916511f/tootsie",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "path": "collection/musical/#tootsie"
   }
 ]

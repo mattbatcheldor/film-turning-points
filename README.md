@@ -20,4 +20,4 @@ See the [archive review](archive-review.md), [spotlight case data](spotlight/cas
 
 
 ### Expanded collection
-387 unique archive entries, including 256 new source-linked editorial studies across 12 genre chapters. [Explore](https://mattbatcheldor.github.io/film-turning-points/collection/) · [Data](collection/cases.json) · [Sources](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv).
+419 unique archive entries, including 288 source-linked editorial genre studies across 12 genre chapters. [Explore](https://mattbatcheldor.github.io/film-turning-points/collection/) · [Data](collection/cases.json) · [Sources](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv).
