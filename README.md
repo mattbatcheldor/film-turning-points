@@ -20,4 +20,7 @@ See the [archive review](archive-review.md), [spotlight case data](spotlight/cas
 
 
 ### Expanded collection
-419 unique archive entries, including 288 source-linked editorial genre studies across 12 genre chapters. [Explore](https://mattbatcheldor.github.io/film-turning-points/collection/) · [Data](collection/cases.json) · [Sources](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv).
+437 unique archive entries, including 306 source-linked editorial genre studies across 12 genre chapters. [Explore](https://mattbatcheldor.github.io/film-turning-points/collection/) · [Data](collection/cases.json) · [Sources](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv).
+
+### Quentin Tarantino pathway
+All ten individually released solo-directed feature films (nine in Tarantino’s own counting convention), four screenplay/original-story cases, anthology and guest direction, an unfinished early work, a joint exhibition project, a combined theatrical release, and an animated short. [Explore the twenty linked studies](collection/quentin-tarantino/). Acting-only cameos, producer-only projects, unverified early fragments and television episodes are outside this pathway. The 2026 Cliff Booth film is a contemporary writing case, not a Tarantino-directed feature.

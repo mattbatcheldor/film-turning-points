@@ -6716,5 +6716,511 @@
     ],
     "status": "Source-linked study",
     "path": "collection/musical/#tootsie"
+  },
+  {
+    "id": "reservoir-dogs",
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "credits": "Quentin Tarantino · Harvey Keitel, Tim Roth, Steve Buscemi, Michael Madsen",
+    "genre": "noir",
+    "subgenre": "Independent crime cinema · neo-noir",
+    "hook": "The heist film turns inward",
+    "move": "Tarantino and editor Sally Menke organise a crime film around nonlinear recollections, clipped professional relationships and the uncertainty following an unseen heist. Sundance Institute supported development through its 1991 Directors Lab.",
+    "impact": "A landmark of American independent filmmaking: a limited set of spaces, an ensemble and distinctive dialogue become the signature of a filmmaker, demonstrating that an ambitious genre film need not depend on expensive spectacle.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/reservoir-dogs-afi-movie-club/",
+        "key": "direct"
+      },
+      {
+        "label": "Sundance Institute · Film and festival history",
+        "url": "https://www.sundance.org/timeline",
+        "key": "direct"
+      },
+      {
+        "label": "Sundance Institute · Film and festival history",
+        "url": "https://www.sundance.org/blogs/sundance40th-40-independent-films-from-40-years-of-sundance-labs/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/noir/#reservoir-dogs"
+  },
+  {
+    "id": "jackie-brown",
+    "title": "Jackie Brown",
+    "year": 1997,
+    "credits": "Quentin Tarantino · Pam Grier, Robert Forster, Samuel L. Jackson",
+    "genre": "noir",
+    "subgenre": "Neo-noir · adaptation · crime drama",
+    "hook": "A familiar crime genre shifts perspective",
+    "move": "Tarantino adapts Elmore Leonard's Rum Punch, placing an experienced woman at the centre of a patient, character-driven crime story. Repeated perspectives and performance shape the drama alongside his familiar cinephile references.",
+    "impact": "The film counters the assumption that an auteur must repeat their breakout formula. It shows how adaptation, casting and restraint can redirect a recognisable cinematic voice toward age, agency and moral complexity.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/ec24ae11-faca-5994-9305-f11970e1ac09/jackie-brown",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/PersonDetails/234417",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/noir/#jackie-brown"
+  },
+  {
+    "id": "kill-bill-vol-2",
+    "title": "Kill Bill: Vol. 2",
+    "year": 2004,
+    "credits": "Quentin Tarantino · Uma Thurman, David Carradine, Michael Madsen",
+    "genre": "action",
+    "subgenre": "Action · revisionist western · martial arts",
+    "hook": "The second volume changes the emotional register",
+    "move": "Where Volume 1 emphasises movement, graphic intensity and genre spectacle, Volume 2 expands dialogue, western-inflected pacing, memory and the personal motivations of the characters.",
+    "impact": "The two-volume project makes genre hybridity and contrasting rhythms an essential part of its design. It offers a case in how a single story can sustain fundamentally different modes of cinematic storytelling.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/kill-bill-vol-2-afi-movie-club/",
+        "key": "direct"
+      },
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://player.bfi.org.uk/rentals/film/watch-kill-bill-vol-2-2004-online?play-film=",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/action/#kill-bill-vol-2"
+  },
+  {
+    "id": "death-proof",
+    "title": "Death Proof",
+    "year": 2007,
+    "credits": "Quentin Tarantino · Kurt Russell, Zoë Bell, Rosario Dawson",
+    "genre": "action",
+    "subgenre": "Exploitation homage · action thriller",
+    "hook": "Physical stunt performance becomes the creative centre",
+    "move": "Tarantino draws attention to performer Zoë Bell's stunt background, combines long conversational passages with carefully staged practical action, and evokes the visual texture of past exploitation cinema.",
+    "impact": "An example of cinema reflecting on its own craft and history through casting, screen movement and deliberate stylistic imperfection. Its standalone presentation is distinct from the original Grindhouse double bill.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/d3a2d040-2fd4-5d29-889b-4b4b29f6faf2/death-proof",
+        "key": "direct"
+      },
+      {
+        "label": "Festival de Cannes · Official programme",
+        "url": "https://www.festival-cannes.com/en/f/death-proof/",
+        "key": "direct"
+      },
+      {
+        "label": "Festival de Cannes · Official programme",
+        "url": "https://www.festival-cannes.com/en/2007/in-competition-death-proof-a-grindhouse-film-by-quentin-tarantino/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/action/#death-proof"
+  },
+  {
+    "id": "inglourious-basterds",
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "credits": "Quentin Tarantino · Mélanie Laurent, Christoph Waltz, Brad Pitt",
+    "genre": "western",
+    "subgenre": "War film · alternate history",
+    "hook": "Cinema itself enters the historical imagination",
+    "move": "Multilingual performances, extended conversational tension and an overtly invented history make the medium's own relationship with wartime memory central to the film.",
+    "impact": "The film tests how genre cinema can use deliberate counterfactual fiction to interrogate representation. Its departures from history are creative choices rather than a record of actual events.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/b1f01a99-ab08-52e8-b1fd-da35caf1e6bd/inglourious-basterds",
+        "key": "direct"
+      },
+      {
+        "label": "Festival de Cannes · Official programme",
+        "url": "https://www.festival-cannes.com/en/f/inglourious-basterds/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/western/#inglourious-basterds"
+  },
+  {
+    "id": "django-unchained",
+    "title": "Django Unchained",
+    "year": 2012,
+    "credits": "Quentin Tarantino · Jamie Foxx, Christoph Waltz, Kerry Washington",
+    "genre": "western",
+    "subgenre": "Revisionist western · historical fiction",
+    "hook": "The western's familiar hero changes",
+    "move": "The film places a formerly enslaved protagonist at the centre of a spaghetti-western-inflected story while confronting the history of slavery through stylised genre fiction.",
+    "impact": "It illustrates both the expressive reach and the contested limits of using popular genre conventions to represent difficult history. Film language can provoke public discussion without replacing historical evidence.",
+    "edition": 9,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/4a5c611f-b6c5-5fad-8bd8-9f55591fd258/django-unchained",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/western/#django-unchained"
+  },
+  {
+    "id": "the-hateful-eight",
+    "title": "The Hateful Eight",
+    "year": 2015,
+    "credits": "Quentin Tarantino · Samuel L. Jackson, Kurt Russell, Jennifer Jason Leigh · cinematography Robert Richardson",
+    "genre": "western",
+    "subgenre": "Revisionist western · large-format cinema",
+    "hook": "A period western revives theatrical presentation",
+    "move": "Tarantino and Richardson use Ultra Panavision 70 photography, with a 65mm negative and selected 70mm roadshow screenings. The wide frame lets ensemble relationships and spatial tension carry a largely confined drama.",
+    "impact": "A notable exhibition turning point in the digital era: the film makes the choice of capture format and theatrical presentation an explicit part of the creative proposition.",
+    "edition": 9,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/7f61a4f0-56fb-5e58-8fea-e2668c66be50/the-hateful-eight",
+        "key": "direct"
+      },
+      {
+        "label": "American Society of Cinematographers · Technical feature",
+        "url": "https://theasc.com/post/feature/ultra-panavision-70/",
+        "key": "direct"
+      },
+      {
+        "label": "Motion Picture Association · Exhibition context",
+        "url": "https://www.motionpictures.org/2015/11/if-you-can-see-hateful-eight-70mm-you-should/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/western/#the-hateful-eight"
+  },
+  {
+    "id": "once-upon-a-time-in-hollywood",
+    "title": "Once Upon a Time… in Hollywood",
+    "year": 2019,
+    "credits": "Quentin Tarantino · Leonardo DiCaprio, Brad Pitt, Margot Robbie",
+    "genre": "drama",
+    "subgenre": "Hollywood drama · alternate history",
+    "hook": "An industry in transition becomes the subject",
+    "move": "Period design, recreated television formats, an actor and a stunt performer's intertwined careers place the changing entertainment industry at the centre of an imagined 1969 Los Angeles.",
+    "impact": "A study of film history as lived cultural memory: screen labour, star personas, nostalgia and an expressly fictionalised past coexist in a commercially ambitious original feature.",
+    "edition": 9,
+    "sources": [
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/05524a28-0fb1-5ab9-aca5-54001f99a85e/once-upon-a-time-in-hollywood",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://www.afi.com/news/once-upon-a-time-in-hollywood-afi-movie-club/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Feature director",
+    "path": "collection/drama/#once-upon-a-time-in-hollywood"
+  },
+  {
+    "id": "true-romance",
+    "title": "True Romance",
+    "year": 1993,
+    "credits": "Tony Scott · screenplay Quentin Tarantino · Christian Slater, Patricia Arquette",
+    "genre": "noir",
+    "subgenre": "Crime romance · screenwriting",
+    "hook": "An emerging writer's voice meets a different director",
+    "move": "Tarantino's script combines romance, genre references and conversational characterisation, while Scott brings his own visual tempo and approach to the completed film.",
+    "impact": "The collaboration reveals how a writer's recognisable sensibility can be transformed by another director, making adaptation between script and screen an important part of authorship.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/67013-TRUE-ROMANCE",
+        "key": "direct"
+      },
+      {
+        "label": "BFI · Film profile or programme",
+        "url": "https://www.bfi.org.uk/film/cdad9778-4b95-5115-a724-fdc900cabef2/true-romance",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Screenplay",
+    "path": "collection/noir/#true-romance"
+  },
+  {
+    "id": "natural-born-killers",
+    "title": "Natural Born Killers",
+    "year": 1994,
+    "credits": "Oliver Stone · original story Quentin Tarantino · screenplay David Veloz, Richard Rutowski, Oliver Stone",
+    "genre": "drama",
+    "subgenre": "Media satire · crime drama",
+    "hook": "Media fragmentation becomes cinematic critique",
+    "move": "Stone and his collaborators rework Tarantino's original story through abrupt shifts in image texture, editing, television forms and subjective imagery.",
+    "impact": "A case in the divergence of authorial voices: the originating story and the finished film's controversial media satire are distinct creative contributions. Tarantino is credited for the story, not the finished screenplay or direction.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/60406-NATURAL-BORN-KILLERS",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/PersonDetails/234417",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Original story",
+    "path": "collection/drama/#natural-born-killers"
+  },
+  {
+    "id": "from-dusk-till-dawn",
+    "title": "From Dusk Till Dawn",
+    "year": 1996,
+    "credits": "Robert Rodriguez · screenplay Quentin Tarantino · story Robert Kurtzman · George Clooney, Quentin Tarantino, Salma Hayek",
+    "genre": "horror",
+    "subgenre": "Crime thriller · vampire horror · genre hybrid",
+    "hook": "A feature changes genre midstream",
+    "move": "Rodriguez directs Tarantino's screenplay as a crime-thriller premise that develops into stylised supernatural horror, foregrounding changes in performance, effects and tonal expectation.",
+    "impact": "It shows how established genre expectations can be deliberately reorganised inside one film. The filmmaking partnership is significant without conflating the writer's work with Rodriguez's direction.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "Berlinale · Official programme",
+        "url": "https://www.berlinale.de/en/1996/programme/19960246.html",
+        "key": "direct"
+      },
+      {
+        "label": "Paramount · Official film profile",
+        "url": "https://www.paramount.com/movies/from-dusk-till-dawn",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/PersonDetails/234417",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Screenplay",
+    "path": "collection/horror/#from-dusk-till-dawn"
+  },
+  {
+    "id": "four-rooms",
+    "title": "Four Rooms",
+    "year": 1995,
+    "credits": "Allison Anders, Alexandre Rockwell, Robert Rodriguez, Quentin Tarantino · Tim Roth",
+    "genre": "musical",
+    "subgenre": "Anthology comedy · collaborative direction",
+    "hook": "One location holds four authorial voices",
+    "move": "Four filmmakers direct separate stories linked by a hotel employee and an overarching setting. Tarantino writes and directs the final segment, The Man from Hollywood.",
+    "impact": "An instructive example of anthology cinema and collaboration between 1990s independent filmmakers: a shared premise can support sharply contrasting styles without a single creative author.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Film/59891-FOUR-ROOMS",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/PersonDetails/234417",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Anthology segment director",
+    "path": "collection/musical/#four-rooms"
+  },
+  {
+    "id": "sin-city",
+    "title": "Sin City",
+    "year": 2005,
+    "credits": "Robert Rodriguez, Frank Miller · special guest director Quentin Tarantino",
+    "genre": "noir",
+    "subgenre": "Graphic-novel adaptation · digital neo-noir",
+    "hook": "Graphic design displaces photographic realism",
+    "move": "Rodriguez and Miller use digital production to give a live-action adaptation the visual vocabulary of monochrome comics and selective colour. Tarantino contributes as a guest director, not as the film's principal director.",
+    "impact": "A turning point in the conversation between comics and digital cinema, and a bounded example of creative collaboration across filmmakers.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "Festival de Cannes · Official programme",
+        "url": "https://www.festival-cannes.com/en/f/sin-city/",
+        "key": "direct"
+      },
+      {
+        "label": "Miramax · Director credit",
+        "url": "https://www.miramax.com/profiles/quentin-tarantino/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Guest direction",
+    "path": "collection/noir/#sin-city"
+  },
+  {
+    "id": "grindhouse",
+    "title": "Grindhouse",
+    "year": 2007,
+    "credits": "Robert Rodriguez, Quentin Tarantino · Planet Terror and Death Proof",
+    "genre": "action",
+    "subgenre": "Exhibition format · double feature · exploitation homage",
+    "hook": "The cinema visit becomes part of the work",
+    "move": "Rodriguez and Tarantino combine two features, invented trailers and deliberately aged presentation devices into a single theatrical programme.",
+    "impact": "The release investigates whether an earlier model of cinema-going can be revived as contemporary event entertainment. This is a presentation-format milestone distinct from Death Proof as an individual feature, not an additional solo-directed Tarantino film.",
+    "edition": 8,
+    "sources": [
+      {
+        "label": "American Film Institute · Catalogue or programme",
+        "url": "https://catalog.afi.com/Catalog/MovieDetails/64289",
+        "key": "direct"
+      },
+      {
+        "label": "Festival de Cannes · Official programme",
+        "url": "https://www.festival-cannes.com/en/2007/in-competition-death-proof-a-grindhouse-film-by-quentin-tarantino/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Joint exhibition project",
+    "path": "collection/action/#grindhouse"
+  },
+  {
+    "id": "kill-bill-the-whole-bloody-affair",
+    "title": "Kill Bill: The Whole Bloody Affair",
+    "year": 2025,
+    "credits": "Quentin Tarantino · Uma Thurman · combined theatrical release",
+    "genre": "action",
+    "subgenre": "Director's cut · theatrical release milestone",
+    "hook": "The divided feature is reunited",
+    "move": "The two previously released volumes are presented as one long-form film in a 2025 theatrical release, following earlier limited screenings of the combined version.",
+    "impact": "The release illustrates how distribution decisions affect narrative experience, and how a filmmaker can revisit presentation of an existing work. It is an alternate cut and exhibition case, not a new unrelated feature.",
+    "edition": 10,
+    "sources": [
+      {
+        "label": "Peacock · Official release history",
+        "url": "https://www.peacocktv.com/blog/how-to-stream-kill-bill-the-whole-bloody-affair-peacock-quentin-tarantino",
+        "key": "direct"
+      },
+      {
+        "label": "Screen International · Release report",
+        "url": "https://www.screendaily.com/news/lionsgate-to-release-kill-bill-the-whole-bloody-affair-in-december/5209528.article",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Combined cut / release event",
+    "path": "collection/action/#kill-bill-the-whole-bloody-affair"
+  },
+  {
+    "id": "the-lost-chapter-yuki-s-revenge",
+    "title": "The Lost Chapter: Yuki's Revenge",
+    "year": 2025,
+    "credits": "Quentin Tarantino · Uma Thurman · Epic Games and The Third Floor",
+    "genre": "animation",
+    "subgenre": "Animated short · virtual production · gaming-to-film",
+    "hook": "Unfilmed material becomes a real-time cinematic short",
+    "move": "A previously unrealised Kill Bill chapter is produced with Unreal Engine and performance-driven animation, premieres inside Fortnite and accompanies selected theatrical screenings of the combined Kill Bill film.",
+    "impact": "An emerging turning point at the intersection of real-time production, games, cinematic storytelling and distribution. The short's long-term significance is still developing.",
+    "edition": 10,
+    "sources": [
+      {
+        "label": "Epic Games · Official announcement",
+        "url": "https://www.epicgames.com/site/news/quentin-tarantinos-the-lost-chapter-yukis-revenge-premieres-in-fortnite-november-30-at-2-pm-et?lang=en-ca",
+        "key": "direct"
+      },
+      {
+        "label": "Unreal Engine · Production feature",
+        "url": "https://www.unrealengine.com/spotlights/step-behind-the-camera-of-quentin-tarantinos-the-lost-chapter-yukis-revenge",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Short-form director",
+    "path": "collection/animation/#the-lost-chapter-yuki-s-revenge"
+  },
+  {
+    "id": "my-best-friend-s-birthday",
+    "title": "My Best Friend's Birthday",
+    "year": 1987,
+    "credits": "Quentin Tarantino · co-written with Craig Hamann",
+    "genre": "musical",
+    "subgenre": "Unfinished early film · independent comedy",
+    "hook": "A formative experiment in making a film",
+    "move": "Tarantino and collaborators attempt an independent black-and-white comedy during his early years. The film remains unfinished; its surviving material and documented production are not a completed commercial feature.",
+    "impact": "An instructive origin case rather than a claim of industry-wide influence: it reflects the practical apprenticeship, collaboration and genre enthusiasm that preceded Tarantino's later professional films.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "TIFF · Higher Learning filmography",
+        "url": "https://s3.amazonaws.com/content.tiff.net/contents-old/higherlearning/events/roger_avary/pdf/FILMOGRAPHY_Avary_062012.pdf#page=4",
+        "key": "direct"
+      },
+      {
+        "label": "BearManor Media · Production history",
+        "url": "https://www.bearmanormedia.com/products/my-best-friends-birthday-the-making-of-a-quentin-tarantino-film-hardcover-edition-by-andrew-j-rausch",
+        "key": "direct"
+      },
+      {
+        "label": "/Film · Early production context",
+        "url": "https://www.slashfilm.com/495912/quentin-tarantinos-my-best-friends-birthday/",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Unfinished early film",
+    "path": "collection/musical/#my-best-friend-s-birthday"
+  },
+  {
+    "id": "the-further-mis-adventures-of-cliff-booth",
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "credits": "David Fincher · screenplay Quentin Tarantino · Brad Pitt",
+    "genre": "noir",
+    "subgenre": "Crime drama · streaming-era authorship",
+    "hook": "A character moves between two filmmakers",
+    "move": "Fincher directs a new Tarantino screenplay returning to the character introduced in Once Upon a Time… in Hollywood. Netflix announced an IMAX presentation on 25 November followed by streaming on 23 December 2026.",
+    "impact": "This contemporary research case examines creative continuity across distinct directors and theatrical-to-platform distribution. It is not a Tarantino-directed feature, and its longer-term influence cannot yet be assessed.",
+    "edition": 10,
+    "sources": [
+      {
+        "label": "Netflix · Official release and credits",
+        "url": "https://media.netflix.com/en/only-on-netflix/82054606",
+        "key": "direct"
+      },
+      {
+        "label": "Netflix · Official release and credits",
+        "url": "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date?inapp=true",
+        "key": "direct"
+      }
+    ],
+    "status": "Source-linked study",
+    "tarantino_role": "Screenplay",
+    "path": "collection/noir/#the-further-mis-adventures-of-cliff-booth"
   }
 ]
