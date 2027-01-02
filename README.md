@@ -1,26 +1,33 @@
 # Film Turning Points — Cinematic edition
 
-Open `index.html` in a web browser, or upload the **contents** of this folder to your GitHub Pages repository. All 100 case images are local WebP files, so edition pages remain readable offline; external evidence and licence links require an internet connection.
+An independent editorial archive by Matthew Batcheldor.
 
-## Changes
-- All ten editions, all 100 existing cases, case text and evidence URLs preserved.
-- Replaced abstract opening-story SVGs with locally packaged archival or context photography.
-- Unique image for every case, visible in the case list and expanded evidence column.
-- Updated visual system with dark cinema feature panels, amber accents, cream editorial typography, and responsive navigation and story rows.
-- Added source and licence attribution in expanded cases and `image-credits.html`. `image-sources.csv` contains original asset URLs, source pages, reported licences, creators, contextual labels, source descriptions, and source restrictions.
-- Case index deep links now open the linked case.
+**Current archive: 430 unique entries** across ten chronological editions and twelve genre chapters (93 core cases + 31 new companion studies + 306 genre studies). The 34-study curator’s collection also revisits three core cases; those revisits are not counted twice. Director and actor pathways cross-link existing records.
 
-Rights status is reported from the published Wikimedia Commons file metadata, not independently warranted. Photographs of later events, exhibits, people and technologies are contextual images rather than film stills. Check source pages and applicable public-domain, trademark and personality rights before public release. Image files retain their stated licence; this package does not claim exclusive image ownership.
+- [Explore the archive](https://mattbatcheldor.github.io/film-turning-points/)
+- [Search the complete index](https://mattbatcheldor.github.io/film-turning-points/the-index/)
+- [Browse the genre chapters](https://mattbatcheldor.github.io/film-turning-points/collection/)
+- [Read the curator’s collection](https://mattbatcheldor.github.io/film-turning-points/spotlight/)
 
-## Curator’s collection — 27 December 2026
+## Editorial structure and source records
 
-The original ten editions and 93 core cases remain unchanged in substance. The [curator’s collection](spotlight/) adds 31 companion studies and revisits three original cases: 17 action films, 12 additional science-fiction films and five director studies. The [central index](the-index/) includes all 131 unique studies. Companion films are linked to their chronological editions. Seven director pathways reflect Matthew’s stated favourite filmmakers. Generated atmosphere illustrations are clearly marked; actual portrait photographs retain source and licence attribution.
+The ten chronological editions form the historical spine. Seven of the original 100 core cases were explicitly removed on 27 December 2026 because they did not meet the turning-point criterion. This leaves 93 cases. Their identifiers remain stable; they are not renumbered to close the gaps.
 
-See the [archive review](archive-review.md), [spotlight case data](spotlight/cases.json), [claim ledger](spotlight/claim-ledger.csv) and [image sources](spotlight/image-sources.csv).
+The curator’s collection contains 34 studies (31 additions and three core revisits), including action, science fiction and favourite filmmakers. The 306 further genre studies give the archive depth without replacing the historical spine. The dedicated Quentin Tarantino pathway links 20 studies; Jack Nicholson and director pathways are lenses into the archive, not extra entries.
 
+- [Current editorial review](archive-review.md)
+- [Genre case data](collection/cases.json)
+- [Claim ledger](collection/claim-ledger.csv)
+- [Source register](collection/source-register.csv)
+- [Case-by-case editorial verification register](collection/editorial-verification.csv)
+- [Companion case data](spotlight/cases.json) and [claim ledger](spotlight/claim-ledger.csv)
 
-### Expanded collection
-430 unique archive entries, including 306 source-linked editorial genre studies across 12 genre chapters. [Explore](https://mattbatcheldor.github.io/film-turning-points/collection/) · [Data](collection/cases.json) · [Sources](collection/source-register.csv) · [Claim ledger](collection/claim-ledger.csv).
+The 2 January 2027 reconciliation checked all 430 index entries, all genre records against their claim ledger and source register, the 34 companion records and all 28 HTML pages for internal links. Film-specific external source reviews were completed for 26 priority genre studies; 72 further genre studies rely on contextual/list sources only and are prioritised for stronger citations. All analytical significance statements remain editorial interpretations. A linked or registered source is not proof that every associated factual or causal proposition is independently verified.
 
-### Quentin Tarantino pathway
-All ten individually released solo-directed feature films (nine in Tarantino’s own counting convention), four screenplay/original-story cases, anthology and guest direction, an unfinished early work, a joint exhibition project, a combined theatrical release, and an animated short. [Explore the twenty linked studies](collection/quentin-tarantino/). Acting-only cameos, producer-only projects, unverified early fragments and television episodes are outside this pathway. The 2026 Cliff Booth film is a contemporary writing case, not a Tarantino-directed feature.
+## Imagery and publishing
+
+Core cases use credited archival or contextual photography, title cards or linked video thumbnails. The [image credit page](image-credits.html) covers all 93 current core cases. [Local image source records](image-sources.csv) apply to the retained locally sourced photographs; film and video rights are separate. The genre chapter atmosphere illustrations are original AI-generated editorial imagery, not film stills. The [curator image sources](spotlight/image-sources.csv) record portrait and illustration provenance.
+
+The original 100 illustrated-case package is historical, not the current case count. Source licences apply to the credited source assets, not blanket permission for underlying film rights, marks or depicted persons. The archive does not claim exclusive image ownership.
+
+Open `index.html` in a browser or publish the repository root from `main` to GitHub Pages. External evidence and media links require an internet connection.

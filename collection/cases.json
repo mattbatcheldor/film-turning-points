@@ -75,12 +75,17 @@
     "edition": 1,
     "sources": [
       {
+        "label": "Museo Nazionale del Cinema · Restoration history",
+        "url": "https://www.museocinema.it/en/exhibitions/cabiria-cabiria-restoration",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great silent epics",
         "url": "https://www.bfi.org.uk/lists/10-great-silent-epics",
         "key": "silentepic"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/silent/#cabiria"
   },
   {
@@ -101,7 +106,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/silent/#les-vampires"
   },
   {
@@ -148,12 +153,17 @@
     "edition": 2,
     "sources": [
       {
+        "label": "Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/27630",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great silent horror films",
         "url": "https://www.bfi.org.uk/lists/10-great-silent-horror-films",
         "key": "silenthor"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/silent/#the-phantom-carriage"
   },
   {
@@ -169,12 +179,22 @@
     "edition": 2,
     "sources": [
       {
+        "label": "Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/574-nanook-of-the-north",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Film catalogue",
+        "url": "https://catalog.afi.com/Catalog/MovieDetails/1598",
+        "key": "direct"
+      },
+      {
         "label": "BFI · Filmmakers’ Greatest Documentaries",
         "url": "https://www.bfi.org.uk/sight-and-sound/filmmakers-greatest-documentaries-all-time",
         "key": "doc"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/silent/#nanook-of-the-north"
   },
   {
@@ -304,12 +324,22 @@
     "edition": 3,
     "sources": [
       {
+        "label": "Festival des Cinémas d’Asie de Vesoul · Film programme",
+        "url": "https://archives.cinemas-asie.com/en/movies/item/3833-the-legend-of-the-white-serpent.html",
+        "key": "direct"
+      },
+      {
+        "label": "National Film Archive of Japan · Restoration report",
+        "url": "https://www.nfaj.go.jp/wp-content/uploads/NFAJ-Annual-Report_-2018-2.pdf#page=7",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 50 key anime films",
         "url": "https://www.bfi.org.uk/sight-and-sound/lists/50-key-anime-films",
         "key": "anime50"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#the-tale-of-the-white-serpent"
   },
   {
@@ -673,12 +703,12 @@
     "edition": 7,
     "sources": [
       {
-        "label": "GKIDS · Satoshi Kon",
-        "url": "https://gkids.com/creators/satoshi-kon/",
-        "key": "kon"
+        "label": "International Film Festival Rotterdam · Film programme",
+        "url": "https://iffr.com/en/iffr/2000/films/patlabor-2-the-movie",
+        "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#patlabor-2-the-movie"
   },
   {
@@ -694,12 +724,17 @@
     "edition": 7,
     "sources": [
       {
+        "label": "BFI Player · Film profile",
+        "url": "https://player.bfi.org.uk/subscription/film/watch-ghost-in-the-shell-1995-online",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 50 key anime films",
         "url": "https://www.bfi.org.uk/sight-and-sound/lists/50-key-anime-films",
         "key": "anime50"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#ghost-in-the-shell"
   },
   {
@@ -715,6 +750,16 @@
     "edition": 7,
     "sources": [
       {
+        "label": "GKIDS · Official distributor film profile",
+        "url": "https://gkids.com/films/princess-mononoke/",
+        "key": "direct"
+      },
+      {
+        "label": "Spanish Ministry of Culture · Film catalogue",
+        "url": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=6800",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great anime films",
         "url": "https://www.bfi.org.uk/lists/10-great-anime-films",
         "key": "anime"
@@ -725,7 +770,7 @@
         "key": "anime50"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#princess-mononoke"
   },
   {
@@ -741,14 +786,14 @@
     "edition": 7,
     "sources": [
       {
+        "label": "GKIDS · Official distributor film profile",
+        "url": "https://gkids.com/films/perfect-blue/",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great anime films",
         "url": "https://www.bfi.org.uk/lists/10-great-anime-films",
         "key": "anime"
-      },
-      {
-        "label": "BFI · 10 great anime films of the 21st century",
-        "url": "https://www.bfi.org.uk/lists/10-great-anime-films-21st-century",
-        "key": "anime21"
       },
       {
         "label": "BFI · Great Japanese films, year by year",
@@ -756,7 +801,7 @@
         "key": "japan"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#perfect-blue"
   },
   {
@@ -948,6 +993,11 @@
     "edition": 9,
     "sources": [
       {
+        "label": "CoMix Wave Films · Official production profile",
+        "url": "https://www.cwfilms.jp/en/products/article/kiminona.html",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great anime films of the 21st century",
         "url": "https://www.bfi.org.uk/lists/10-great-anime-films-21st-century",
         "key": "anime21"
@@ -958,7 +1008,7 @@
         "key": "anime50"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#your-name"
   },
   {
@@ -974,12 +1024,22 @@
     "edition": 9,
     "sources": [
       {
+        "label": "GKIDS · Official distributor film profile",
+        "url": "https://gkids.com/films/a-silent-voice/",
+        "key": "direct"
+      },
+      {
+        "label": "Spanish Ministry of Culture · Film catalogue",
+        "url": "https://sede.mcu.gob.es/CatalogoICAA/Peliculas/Detalle?Pelicula=9418",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 50 key anime films",
         "url": "https://www.bfi.org.uk/sight-and-sound/lists/50-key-anime-films",
         "key": "anime50"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/anime/#a-silent-voice"
   },
   {
@@ -1315,7 +1375,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/animation/#spider-man-into-the-spider-verse"
   },
   {
@@ -1498,6 +1558,11 @@
     "edition": 3,
     "sources": [
       {
+        "label": "American Film Institute · Film catalogue",
+        "url": "https://catalog.afi.com/Film/26513-SUNSET-BLVD?pos=0&sr=3.937012",
+        "key": "direct"
+      },
+      {
         "label": "BFI · Film profile (Sight and Sound selection)",
         "url": "https://www.bfi.org.uk/film/f43ad3dd-1b5b-5f19-aa10-5f29d8f33da2/sunset-blvd",
         "key": "ssfull"
@@ -1506,14 +1571,9 @@
         "label": "BFI · Sight and Sound 2012 critics’ poll",
         "url": "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012",
         "key": "ss2012"
-      },
-      {
-        "label": "BFI · A great horror film for every year",
-        "url": "https://www.bfi.org.uk/lists/great-horror-film-from-every-year-from-1922-now",
-        "key": "horror"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/noir/#sunset-boulevard"
   },
   {
@@ -1806,12 +1866,17 @@
     "edition": 8,
     "sources": [
       {
-        "label": "BFI · 10 great sci-fi films of the 21st century",
-        "url": "https://www.bfi.org.uk/lists/10-great-sci-fi-films-21st-century",
-        "key": "scifi21"
+        "label": "Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/31458-memories-of-murder",
+        "key": "direct"
+      },
+      {
+        "label": "Korean Film Council · Film catalogue",
+        "url": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20030046",
+        "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/noir/#memories-of-murder"
   },
   {
@@ -1874,14 +1939,14 @@
     "edition": 2,
     "sources": [
       {
+        "label": "BFI Player · Film profile",
+        "url": "https://player.bfi.org.uk/rentals/film/watch-frankenstein-1931-online",
+        "key": "direct"
+      },
+      {
         "label": "BFI · A great horror film for every year",
         "url": "https://www.bfi.org.uk/lists/great-horror-film-from-every-year-from-1922-now",
         "key": "horror"
-      },
-      {
-        "label": "BFI · 10 great silent horror films",
-        "url": "https://www.bfi.org.uk/lists/10-great-silent-horror-films",
-        "key": "silenthor"
       },
       {
         "label": "BFI · Where to begin with the Universal horror cycle",
@@ -1889,7 +1954,7 @@
         "key": "universal"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/horror/#frankenstein"
   },
   {
@@ -1905,17 +1970,22 @@
     "edition": 2,
     "sources": [
       {
+        "label": "BFI · Film profile",
+        "url": "https://www.bfi.org.uk/film/1e392763-cee2-5585-82cf-710b06f42a4c/dracula",
+        "key": "direct"
+      },
+      {
+        "label": "BFI · Bela Lugosi’s Dracula",
+        "url": "https://www.bfi.org.uk/features/why-i-love-bela-lugosis-dracula",
+        "key": "direct"
+      },
+      {
         "label": "BFI · A great horror film for every year",
         "url": "https://www.bfi.org.uk/lists/great-horror-film-from-every-year-from-1922-now",
         "key": "horror"
-      },
-      {
-        "label": "BFI · Hammer horror year by year",
-        "url": "https://www.bfi.org.uk/lists/news-opinion/news-bfi/lists/great-hammer-horror-film-every-year",
-        "key": "hammer"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/horror/#dracula"
   },
   {
@@ -1973,17 +2043,22 @@
     "edition": 3,
     "sources": [
       {
+        "label": "BFI Player · Film profile",
+        "url": "https://player.bfi.org.uk/rentals/film/watch-the-curse-of-frankenstein-1957-online",
+        "key": "direct"
+      },
+      {
+        "label": "American Film Institute · Film catalogue",
+        "url": "https://catalog.afi.com/Film/52139-THE-CURSE-OF-FRANKENSTEIN",
+        "key": "direct"
+      },
+      {
         "label": "BFI · A great horror film for every year",
         "url": "https://www.bfi.org.uk/lists/great-horror-film-from-every-year-from-1922-now",
         "key": "horror"
-      },
-      {
-        "label": "BFI · Hammer horror year by year",
-        "url": "https://www.bfi.org.uk/lists/news-opinion/news-bfi/lists/great-hammer-horror-film-every-year",
-        "key": "hammer"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/horror/#the-curse-of-frankenstein"
   },
   {
@@ -2104,6 +2179,11 @@
     "edition": 5,
     "sources": [
       {
+        "label": "Texas State Historical Association · Film history",
+        "url": "https://www.tshaonline.org/handbook/entries/the-texas-chain-saw-massacre-1974",
+        "key": "direct"
+      },
+      {
         "label": "BFI · Film profile (Sight and Sound selection)",
         "url": "https://www.bfi.org.uk/film/8c03b9b1-ae68-5d40-9dc0-5753d2f0f650/the-texas-chain-saw-massacre",
         "key": "ssfull"
@@ -2112,14 +2192,9 @@
         "label": "BFI · A great horror film for every year",
         "url": "https://www.bfi.org.uk/lists/great-horror-film-from-every-year-from-1922-now",
         "key": "horror"
-      },
-      {
-        "label": "BFI · Hammer horror year by year",
-        "url": "https://www.bfi.org.uk/lists/news-opinion/news-bfi/lists/great-hammer-horror-film-every-year",
-        "key": "hammer"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/horror/#the-texas-chain-saw-massacre"
   },
   {
@@ -2182,7 +2257,7 @@
         "key": "ssfull"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/horror/#the-shining"
   },
   {
@@ -3119,12 +3194,22 @@
     "edition": 8,
     "sources": [
       {
+        "label": "Paramount Pictures · Official film profile",
+        "url": "https://www.paramountpictures.com/movies/minority-report",
+        "key": "direct"
+      },
+      {
+        "label": "Amblin · Official film profile",
+        "url": "https://amblin.com/movie/minority-report/",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great sci-fi films of the 21st century",
         "url": "https://www.bfi.org.uk/lists/10-great-sci-fi-films-21st-century",
         "key": "scifi21"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/scifi/#minority-report"
   },
   {
@@ -3140,12 +3225,17 @@
     "edition": 8,
     "sources": [
       {
+        "label": "BFI · Film profile",
+        "url": "https://www.bfi.org.uk/film/aca1e8dc-9c0d-51fa-abf1-83b68192d3c9/children-of-men",
+        "key": "direct"
+      },
+      {
         "label": "BFI · 10 great sci-fi films of the 21st century",
         "url": "https://www.bfi.org.uk/lists/10-great-sci-fi-films-21st-century",
         "key": "scifi21"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/scifi/#children-of-men"
   },
   {
@@ -4074,17 +4164,17 @@
     "edition": 9,
     "sources": [
       {
+        "label": "Criterion Collection · Film profile",
+        "url": "https://www.criterion.com/films/28576-the-tree-of-life",
+        "key": "direct"
+      },
+      {
         "label": "BFI · Film profile (Sight and Sound selection)",
         "url": "https://www.bfi.org.uk/film/531be794-548f-5370-be5c-281df3b3f29b/the-tree-of-life",
         "key": "ssfull"
-      },
-      {
-        "label": "BFI · 10 great anime films of the 21st century",
-        "url": "https://www.bfi.org.uk/lists/10-great-anime-films-21st-century",
-        "key": "anime21"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/art/#the-tree-of-life"
   },
   {
@@ -5998,7 +6088,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/musical/#amazon-women-on-the-moon"
   },
   {
@@ -6024,7 +6114,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/animation/#the-transformers-the-movie"
   },
   {
@@ -6050,7 +6140,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "path": "collection/action/#transformers"
   },
   {
@@ -7219,7 +7309,7 @@
         "key": "direct"
       }
     ],
-    "status": "Source-linked study",
+    "status": "Film-specific source review completed; editorial significance is interpretive",
     "tarantino_role": "Screenplay",
     "path": "collection/noir/#the-further-mis-adventures-of-cliff-booth"
   }
