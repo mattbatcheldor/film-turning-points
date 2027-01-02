@@ -7312,5 +7312,144 @@
     "status": "Film-specific source review completed; editorial significance is interpretive",
     "tarantino_role": "Screenplay",
     "path": "collection/noir/#the-further-mis-adventures-of-cliff-booth"
+  },
+  {
+    "id": "the-abyss",
+    "title": "The Abyss",
+    "year": 1989,
+    "credits": "James Cameron · Ed Harris, Mary Elizabeth Mastrantonio",
+    "genre": "scifi",
+    "subgenre": "Science fiction · underwater effects",
+    "hook": "Digital effects become a character",
+    "move": "Cameron and Industrial Light & Magic integrated a computer-generated water creature into live-action footage of the undersea rig's interior. The animated form reflects the photographed environment and imitates human facial expressions. The film won the 1990 Academy Award for visual effects.",
+    "impact": "An important bridge between earlier computer animation and the lifelike digital characters of the 1990s. The water creature demonstrated what expressive CGI could contribute to a dramatic scene, anticipating the shape-changing T-1000 in Terminator 2.",
+    "edition": 6,
+    "sources": [
+      {
+        "label": "Spanish Ministry of Culture · Film catalogue",
+        "url": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=20752",
+        "key": "direct"
+      },
+      {
+        "label": "Industrial Light & Magic · Visual effects project",
+        "url": "https://www.ilm.com/vfx/the-abyss/",
+        "key": "direct"
+      },
+      {
+        "label": "Ars Electronica archive · Contemporary technical account",
+        "url": "https://archive.aec.at/media/assets/6a013a82e0033b78a0d44e4d10e5f44c.pdf#page=1",
+        "key": "direct"
+      },
+      {
+        "label": "Academy of Motion Picture Arts and Sciences · 1990 visual effects winner",
+        "url": "https://www.oscars.org/oscars/ceremonies/1990/C",
+        "key": "direct"
+      },
+      {
+        "label": "Spark CG Society · Effects history",
+        "url": "https://sparkcg.org/archive/sparkfx.09.php",
+        "key": "direct"
+      }
+    ],
+    "status": "Film-specific source review completed; editorial significance is interpretive",
+    "path": "collection/scifi/#the-abyss"
+  },
+  {
+    "id": "strange-days",
+    "title": "Strange Days",
+    "year": 1995,
+    "credits": "Kathryn Bigelow · Ralph Fiennes, Angela Bassett",
+    "genre": "scifi",
+    "subgenre": "Cyberpunk · science-fiction thriller",
+    "hook": "Cinema enters recorded subjectivity",
+    "move": "Bigelow and cinematographer Matthew Leonetti used first-person camera movement, Steadicam and a modified lightweight camera to represent recordings of characters' experiences. The fictional technology turns perception itself into material that can be shared, sold or manipulated.",
+    "impact": "The film connects immersive media with questions of surveillance, exploitation and who controls evidence. Its point-of-view sequences offer a distinctive cinematic approach to embodiment and mediated experience, making it an especially relevant precursor for discussions of virtual reality and first-person storytelling.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "BFI · Film profile",
+        "url": "https://www.bfi.org.uk/film/67642a57-455d-544c-a3ac-1ff973415016/strange-days",
+        "key": "direct"
+      },
+      {
+        "label": "Film at Lincoln Center · Film programme",
+        "url": "https://www.filmlinc.org/films/strange-days/",
+        "key": "direct"
+      },
+      {
+        "label": "University of Wisconsin–Madison Cinematheque · Cinematography and thematic context",
+        "url": "https://cinema.wisc.edu/2024/03/05/strange-days-virtues-would-be-sci-fi-blockbuster/",
+        "key": "direct"
+      }
+    ],
+    "status": "Film-specific source review completed; editorial significance is interpretive",
+    "path": "collection/scifi/#strange-days"
+  },
+  {
+    "id": "starship-troopers",
+    "title": "Starship Troopers",
+    "year": 1997,
+    "credits": "Paul Verhoeven · Casper Van Dien, Denise Richards",
+    "genre": "scifi",
+    "subgenre": "Science fiction · action · political satire",
+    "hook": "Military spectacle becomes satire",
+    "move": "Verhoeven combines exaggerated recruitment broadcasts with interstellar combat and computer-generated alien creatures. Tippett Studio describes the effects workload as a decisive transition to a full-CG facility.",
+    "impact": "The film demonstrates how blockbuster action can critique the ideology it appears to celebrate. It is also a documented milestone in the growth of feature-film creature animation, making its combination of digital spectacle and political satire an instructive companion to RoboCop and Total Recall.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "Sony Pictures · Official film profile",
+        "url": "https://www.sonypictures.com/movies/starshiptroopers",
+        "key": "direct"
+      },
+      {
+        "label": "Netherlands Film Festival · Film programme",
+        "url": "https://www.filmfestival.nl/en/film/starship-troopers",
+        "key": "direct"
+      },
+      {
+        "label": "Tippett Studio · Visual effects project",
+        "url": "https://www.tippett.com/portfolio/starship-troopers/",
+        "key": "direct"
+      },
+      {
+        "label": "ACMI · Film collection",
+        "url": "https://www.acmi.net.au/works/88179/",
+        "key": "direct"
+      }
+    ],
+    "status": "Film-specific source review completed; editorial significance is interpretive",
+    "path": "collection/scifi/#starship-troopers"
+  },
+  {
+    "id": "the-fifth-element",
+    "title": "The Fifth Element",
+    "year": 1997,
+    "credits": "Luc Besson · Bruce Willis, Milla Jovovich, Gary Oldman",
+    "genre": "scifi",
+    "subgenre": "Science fiction · action · production design",
+    "hook": "The future is designed in colour",
+    "move": "Besson's film draws on European comics, including the work of Moebius and Jean-Claude Mézières, with Dan Weil's production design and Jean-Paul Gaultier's costumes. It combines stylised cityscapes, practical design and digital effects. The film opened the 1997 Cannes Film Festival and received its technical commission prize.",
+    "impact": "A vivid alternative to the sombre futurism of Blade Runner: space opera becomes an expansive, colourful design language in which fashion, architecture and comics are integral to the spectacle. It broadens the archive's account of how European creative traditions shaped large-scale science-fiction cinema.",
+    "edition": 7,
+    "sources": [
+      {
+        "label": "Festival de Cannes · 1997 opening film and technical prize",
+        "url": "https://www.festival-cannes.com/en/f/le-cinquieme-element/",
+        "key": "direct"
+      },
+      {
+        "label": "Berlinale · Retrospective programme and design context",
+        "url": "https://www.berlinale.de/en/2017/programme/201702290.html",
+        "key": "direct"
+      },
+      {
+        "label": "Gaumont · Official film profile",
+        "url": "https://www.gaumont.com/en/movie/the-fifth-element",
+        "key": "direct"
+      }
+    ],
+    "status": "Film-specific source review completed; editorial significance is interpretive",
+    "path": "collection/scifi/#the-fifth-element"
   }
 ]

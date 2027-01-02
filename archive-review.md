@@ -7,10 +7,10 @@
 | --- | ---: |
 | Historical spine: 10 chronological editions | 93 |
 | Curator’s collection: 34 studies, of which 3 revisit existing core cases | 31 |
-| Expanded collection: 12 genre chapters | 306 |
-| **Total** | **430** |
+| Expanded collection: 12 genre chapters | 310 |
+| **Total** | **434** |
 
-The earlier total of 437 was accurate for the pre-cut snapshot. Commit [af8150a](https://github.com/mattbatcheldor/film-turning-points/commit/af8150ae20f8312151fbe992f27fc3f63dd1566a) deliberately removed seven core cases that did not satisfy the turning-point criterion: fil-054, fil-067, fil-068, fil-072, fil-074, fil-077 and fil-094. The 93 remaining core IDs and all 31 new companion and 306 genre records are represented in the central index. No reinstatement or renumbering was required.
+The earlier total of 437 was accurate for the pre-cut snapshot. Commit [af8150a](https://github.com/mattbatcheldor/film-turning-points/commit/af8150ae20f8312151fbe992f27fc3f63dd1566a) deliberately removed seven core cases that did not satisfy the turning-point criterion: fil-054, fil-067, fil-068, fil-072, fil-074, fil-077 and fil-094. The seven-case cut brought the archive to 430. The four approved sci-fi additions bring the current count to 434; the 93 remaining core IDs, 31 new companion studies and 310 genre records are represented in the central index. No reinstatement or renumbering was required.
 
 | Chronological edition | Current core cases |
 | --- | ---: |
@@ -28,20 +28,34 @@ The earlier total of 437 was accurate for the pre-cut snapshot. Commit [af8150a]
 
 ## Structural verification
 
-- 430 searchable index rows (93 core, 31 companion and 306 genre); no duplicated core IDs or duplicate exact title/year combinations across the indexed records.
+- 434 searchable index rows (93 core, 31 companion and 310 genre); no duplicated core IDs or duplicate exact title/year combinations across the indexed records.
 - 34 curator studies, including three core revisits; all 68 companion claim-ledger records accounted for.
-- 306 genre case records; one claim-ledger record per case; source register matches the case sources; all 306 case anchors resolve.
+- 310 genre case records; one claim-ledger record per case; source register matches the case sources; all 310 case anchors resolve.
 - All 93 core cases have an image-credit entry (local photographs or linked video/title-card treatments); 37 currently retained local photo records are in the original image source register.
 - All 28 HTML pages checked for relative link, asset and anchor targets in the repository, with no broken targets detected. Repaired two malformed film-specific BFI URLs on genre cards and split 26 compound core citations into separate clickable hyperlinks (external destination availability not comprehensively tested). This verifies static repository consistency, not live deployment, regional playback or external media rights.
-- All case counts on the public-facing index and collection are reconciled to 430, including the corrected curator-page core statistic.
+- All case counts on the public-facing index and collection are reconciled to 434, including the corrected curator-page core statistic.
 
 ## Source and editorial verification
 
-The updated [claim ledger](collection/claim-ledger.csv) and [source register](collection/source-register.csv) now include 480 source records (317 distinct URLs) for the genre collection. 26 priority genre studies were checked against film-specific sources (including the BFI, AFI, film archives, official distributors, production companies and festival catalogues); 19 studies received improved citations, two malformed BFI URLs were repaired and five further studies received a focused external-source check. Irrelevant or weak genre-list references were removed where identified (for example Patlabor 2, Memories of Murder, The Tree of Life and the horror-film references).
+The updated [claim ledger](collection/claim-ledger.csv) and [source register](collection/source-register.csv) now include 495 source records (332 distinct URLs) for the genre collection. 30 priority genre studies were checked against film-specific sources (including the BFI, AFI, film archives, official distributors, production companies and festival catalogues); 19 studies received improved citations, two malformed BFI URLs were repaired and five further studies received a focused external-source check, and four new sci-fi cases were reviewed against film-specific sources. Irrelevant or weak genre-list references were removed where identified (for example Patlabor 2, Memories of Murder, The Tree of Life and the horror-film references).
 
-The [case-by-case verification register](collection/editorial-verification.csv) tracks all 306 genre studies, structural status, source coverage, independently reviewed source URLs and the precise scope of each review. 234 cases include a film-specific source candidate; 72 rely on contextual/list sources and should be prioritised for stronger film-specific evidence. The latter count is a triage measure based on source metadata, not a finding that contextual references are necessarily wrong.
+The [case-by-case verification register](collection/editorial-verification.csv) tracks all 310 genre studies, structural status, source coverage, independently reviewed source URLs and the precise scope of each review. 238 cases include a film-specific source candidate; 72 rely on contextual/list sources and should be prioritised for stronger film-specific evidence. The latter count is a triage measure based on source metadata, not a finding that contextual references are necessarily wrong.
 
 Film identification and relevant creative context were checked for the priority cases. Remaining historical assertions and analytical interpretations require individual evaluation; no unsupported blanket verification is claimed. This audit does not independently verify every external URL, image licence or legacy claim. An opinion about a film's significance remains an editorial judgement rather than a settled empirical conclusion.
+
+
+## Approved sci-fi/action expansion · 2 January 2027
+
+Four previously absent films were selected and approved as additional studies in the science fiction and speculative cinema chapter; the new [seven-study selection](collection/scifi/#seven-standout-studies) cross-links Blade Runner, Inception and Kill Bill: Vol. 1 as well as the four additions. The records are linked to action without duplicating them in the count.
+
+| New case | Edition | Turning-point rationale |
+| --- | ---: | --- |
+| [The Abyss](collection/scifi/#the-abyss) | 06 | CGI as an expressive presence in live-action cinema; verified visual-effects Academy Award and technical history. |
+| [Strange Days](collection/scifi/#strange-days) | 07 | Immersive subjective cinematography and the politics of mediated experience. |
+| [Starship Troopers](collection/scifi/#starship-troopers) | 07 | Militaristic spectacle as political satire; documented shift of Tippett Studio to a full-CG facility. |
+| [The Fifth Element](collection/scifi/#the-fifth-element) | 07 | European comic-book, fashion and production design in a colourful sci-fi blockbuster; Cannes technical recognition. |
+
+The science-fiction chapter now contains 28 genre studies, and stale related-entry tallies on the science-fiction, art and comedy chapter pages have been corrected to match their actual links. The historical edition 06 and 07 expansion lists now contain 43 and 42 genre records respectively. All four new case records carry at least three reviewed film-specific citations, with links to the source register, claim ledger and editorial verification register. No new artwork or media rights claims are introduced. Significance statements remain editorial interpretations.
 
 ---
 
